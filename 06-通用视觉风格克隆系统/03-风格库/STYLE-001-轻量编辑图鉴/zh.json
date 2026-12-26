@@ -1,0 +1,23 @@
+{
+  "style_id": "STYLE-001",
+  "version": "1.0",
+  "theme": "{{theme}}",
+  "style": {
+    "medium": "平面编辑插图，理性轻松",
+    "palette": "米白底、青绿主色、赭橙强调",
+    "lighting": "平光，无投影",
+    "composition": "三列等宽网格，统一边距",
+    "scale": "同级图标等大，数据比例锁定",
+    "shape": "圆角几何，统一细线",
+    "edges": "清晰硬边",
+    "finish": "全局一致，焦点用强调色",
+    "texture": "纯色哑光，无颗粒",
+    "subject_rules": "保留主题识别特征，背景简化",
+    "density": "适中，卡片间留白",
+    "anchor": "单一强调色焦点",
+    "tension": "规则网格与圆润轮廓对比",
+    "typography": "无衬线，标题与标签分级",
+    "geometry_lock": "禁止改变数值、刻度、拓扑",
+    "negative": "无写实光影、无无关主题元素"
+  }
+}

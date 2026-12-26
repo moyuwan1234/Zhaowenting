@@ -1,0 +1,23 @@
+{
+  "style_id": "STYLE-001",
+  "version": "1.0",
+  "theme": "{{theme}}",
+  "style": {
+    "medium": "flat editorial illustration, calm and approachable",
+    "palette": "off-white ground, teal primary, ochre accent",
+    "lighting": "flat lighting, no cast shadows",
+    "composition": "three equal columns, consistent margins",
+    "scale": "equal peer icon sizes, preserve data scale",
+    "shape": "rounded geometry, uniform thin strokes",
+    "edges": "crisp hard edges",
+    "finish": "uniform finish, accent color for focus",
+    "texture": "matte solid colors, no grain",
+    "subject_rules": "retain subject identifiers, simplify background",
+    "density": "moderate density, card gutters",
+    "anchor": "single accent-color focal point",
+    "tension": "rigid grid versus rounded contours",
+    "typography": "sans serif, distinct title and label hierarchy",
+    "geometry_lock": "never alter values, scales or topology",
+    "negative": "no realistic lighting or unrelated subject elements"
+  }
+}
