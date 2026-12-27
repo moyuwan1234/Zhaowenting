@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1086" height="760" viewBox="0 0 1086 760" role="img" aria-labelledby="title desc">
+<title id="title">西游妖怪身份档案 V1.1 精确数据图层</title>
+<desc id="desc">10个独立等角36度角色单元；5类身份占3、3、2、1、1；动因2、2、2、4；归宿8、1、1。只用于选录样本，不是全书统计。此图层不含原稿插画。</desc>
+<g font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif">
+<g id="paper"><rect width="1086" height="760" fill="#FAF6EB"/></g>
+<defs>
+<clipPath id="portrait-mask-Y005"><path d="M 85.024392,186.030867 A 330,330 0 0 1 250.024392,66.151350 L 280.926091,161.257001 A 230,230 0 0 0 165.926091,244.809392 Z"/></clipPath>
+<clipPath id="portrait-mask-Y006"><path d="M 250.024392,66.151350 A 330,330 0 0 1 453.975608,66.151350 L 423.073909,161.257001 A 230,230 0 0 0 280.926091,161.257001 Z"/></clipPath>
+<clipPath id="portrait-mask-Y019"><path d="M 453.975608,66.151350 A 330,330 0 0 1 618.975608,186.030867 L 538.073909,244.809392 A 230,230 0 0 0 423.073909,161.257001 Z"/></clipPath>
+<clipPath id="portrait-mask-Y014"><path d="M 618.975608,186.030867 A 330,330 0 0 1 682.000000,380.000000 L 582.000000,380.000000 A 230,230 0 0 0 538.073909,244.809392 Z"/></clipPath>
+<clipPath id="portrait-mask-Y020"><path d="M 682.000000,380.000000 A 330,330 0 0 1 618.975608,573.969133 L 538.073909,515.190608 A 230,230 0 0 0 582.000000,380.000000 Z"/></clipPath>
+<clipPath id="portrait-mask-Y025"><path d="M 618.975608,573.969133 A 330,330 0 0 1 453.975608,693.848650 L 423.073909,598.742999 A 230,230 0 0 0 538.073909,515.190608 Z"/></clipPath>
+<clipPath id="portrait-mask-Y013"><path d="M 453.975608,693.848650 A 330,330 0 0 1 250.024392,693.848650 L 280.926091,598.742999 A 230,230 0 0 0 423.073909,598.742999 Z"/></clipPath>
+<clipPath id="portrait-mask-Y029"><path d="M 250.024392,693.848650 A 330,330 0 0 1 85.024392,573.969133 L 165.926091,515.190608 A 230,230 0 0 0 280.926091,598.742999 Z"/></clipPath>
+<clipPath id="portrait-mask-Y024"><path d="M 85.024392,573.969133 A 330,330 0 0 1 22.000000,380.000000 L 122.000000,380.000000 A 230,230 0 0 0 165.926091,515.190608 Z"/></clipPath>
+<clipPath id="portrait-mask-Y001"><path d="M 22.000000,380.000000 A 330,330 0 0 1 85.024392,186.030867 L 165.926091,244.809392 A 230,230 0 0 0 122.000000,380.000000 Z"/></clipPath>
+</defs>
+<g id="ring-outer">
+<g id="character-Y005" data-start-angle="-144" data-end-angle="-108" data-span="36">
+<title>金角大王，童子，第35回</title>
+<path id="wedge-Y005" d="M 85.024392,186.030867 A 330,330 0 0 1 250.024392,66.151350 L 280.926091,161.257001 A 230,230 0 0 0 165.926091,244.809392 Z" fill="#DCE5EF" stroke="#FAF6EB" stroke-width="2"/>
+<text x="186.24" y="148.86" font-size="21" font-weight="700" fill="#242B2E" text-anchor="middle">金角大王</text>
+<text x="186.24" y="173.86" font-size="15" font-weight="600" fill="#204F86" text-anchor="middle">第35回</text>
+</g>
+<g id="character-Y006" data-start-angle="-108" data-end-angle="-72" data-span="36">
+<title>银角大王，童子，第35回</title>
+<path id="wedge-Y006" d="M 250.024392,66.151350 A 330,330 0 0 1 453.975608,66.151350 L 423.073909,161.257001 A 230,230 0 0 0 280.926091,161.257001 Z" fill="#DCE5EF" stroke="#FAF6EB" stroke-width="2"/>
+<text x="352.00" y="95.00" font-size="21" font-weight="700" fill="#242B2E" text-anchor="middle">银角大王</text>
+<text x="352.00" y="120.00" font-size="15" font-weight="600" fill="#204F86" text-anchor="middle">第35回</text>
+</g>
+<g id="character-Y019" data-start-angle="-72" data-end-angle="-36" data-span="36">
+<title>黄眉大王，童子，第66回</title>
+<path id="wedge-Y019" d="M 453.975608,66.151350 A 330,330 0 0 1 618.975608,186.030867 L 538.073909,244.809392 A 230,230 0 0 0 423.073909,161.257001 Z" fill="#DCE5EF" stroke="#FAF6EB" stroke-width="2"/>
+<text x="517.76" y="148.86" font-size="21" font-weight="700" fill="#242B2E" text-anchor="middle">黄眉大王</text>
+<text x="517.76" y="173.86" font-size="15" font-weight="600" fill="#204F86" text-anchor="middle">第66回</text>
+</g>
+<g id="character-Y014" data-start-angle="-36" data-end-angle="0" data-span="36">
+<title>青牛精，坐骑，第52回</title>
+<path id="wedge-Y014" d="M 618.975608,186.030867 A 330,330 0 0 1 682.000000,380.000000 L 582.000000,380.000000 A 230,230 0 0 0 538.073909,244.809392 Z" fill="#F4E5C7" stroke="#FAF6EB" stroke-width="2"/>
+<text x="620.20" y="289.86" font-size="21" font-weight="700" fill="#242B2E" text-anchor="middle">青牛精</text>
+<text x="620.20" y="314.86" font-size="15" font-weight="600" fill="#B67B16" text-anchor="middle">第52回</text>
+</g>
+<g id="character-Y020" data-start-angle="0" data-end-angle="36" data-span="36">
+<title>赛太岁，坐骑，第71回</title>
+<path id="wedge-Y020" d="M 682.000000,380.000000 A 330,330 0 0 1 618.975608,573.969133 L 538.073909,515.190608 A 230,230 0 0 0 582.000000,380.000000 Z" fill="#F4E5C7" stroke="#FAF6EB" stroke-width="2"/>
+<text x="620.20" y="464.14" font-size="21" font-weight="700" fill="#242B2E" text-anchor="middle">赛太岁</text>
+<text x="620.20" y="489.14" font-size="15" font-weight="600" fill="#B67B16" text-anchor="middle">第71回</text>
+</g>
+<g id="character-Y025" data-start-angle="36" data-end-angle="72" data-span="36">
+<title>白鹿精，坐骑，第79回</title>
+<path id="wedge-Y025" d="M 618.975608,573.969133 A 330,330 0 0 1 453.975608,693.848650 L 423.073909,598.742999 A 230,230 0 0 0 538.073909,515.190608 Z" fill="#F4E5C7" stroke="#FAF6EB" stroke-width="2"/>
+<text x="517.76" y="605.14" font-size="21" font-weight="700" fill="#242B2E" text-anchor="middle">白鹿精</text>
+<text x="517.76" y="630.14" font-size="15" font-weight="600" fill="#B67B16" text-anchor="middle">第79回</text>
+</g>
+<g id="character-Y013" data-start-angle="72" data-end-angle="108" data-span="36">
+<title>灵感大王，其他所属，第49回</title>
+<path id="wedge-Y013" d="M 453.975608,693.848650 A 330,330 0 0 1 250.024392,693.848650 L 280.926091,598.742999 A 230,230 0 0 0 423.073909,598.742999 Z" fill="#DBE7DB" stroke="#FAF6EB" stroke-width="2"/>
+<text x="352.00" y="659.00" font-size="21" font-weight="700" fill="#242B2E" text-anchor="middle">灵感大王</text>
+<text x="352.00" y="684.00" font-size="15" font-weight="600" fill="#356B50" text-anchor="middle">第49回</text>
+</g>
+<g id="character-Y029" data-start-angle="108" data-end-angle="144" data-span="36">
+<title>玉兔精，其他所属，第95回</title>
+<path id="wedge-Y029" d="M 250.024392,693.848650 A 330,330 0 0 1 85.024392,573.969133 L 165.926091,515.190608 A 230,230 0 0 0 280.926091,598.742999 Z" fill="#DBE7DB" stroke="#FAF6EB" stroke-width="2"/>
+<text x="186.24" y="605.14" font-size="21" font-weight="700" fill="#242B2E" text-anchor="middle">玉兔精</text>
+<text x="186.24" y="630.14" font-size="15" font-weight="600" fill="#356B50" text-anchor="middle">第95回</text>
+</g>
+<g id="character-Y024" data-start-angle="144" data-end-angle="180" data-span="36">
+<title>金翅大鹏，拟制亲缘，第77回</title>
+<path id="wedge-Y024" d="M 85.024392,573.969133 A 330,330 0 0 1 22.000000,380.000000 L 122.000000,380.000000 A 230,230 0 0 0 165.926091,515.190608 Z" fill="#F4D9C9" stroke="#FAF6EB" stroke-width="2"/>
+<text x="83.80" y="464.14" font-size="21" font-weight="700" fill="#242B2E" text-anchor="middle">金翅大鹏</text>
+<text x="83.80" y="489.14" font-size="15" font-weight="600" fill="#B84F29" text-anchor="middle">第77回</text>
+</g>
+<g id="character-Y001" data-start-angle="180" data-end-angle="216" data-span="36">
+<title>黑熊精，原所属未明，第17回</title>
+<path id="wedge-Y001" d="M 22.000000,380.000000 A 330,330 0 0 1 85.024392,186.030867 L 165.926091,244.809392 A 230,230 0 0 0 122.000000,380.000000 Z" fill="#E4E6DB" stroke="#FAF6EB" stroke-width="2"/>
+<text x="83.80" y="289.86" font-size="21" font-weight="700" fill="#242B2E" text-anchor="middle">黑熊精</text>
+<text x="83.80" y="314.86" font-size="15" font-weight="600" fill="#626D59" text-anchor="middle">第17回</text>
+</g>
+</g>
+<g id="ring-categories">
+<g data-category="童子" data-count="3" data-span="108">
+<path d="M 165.926091,244.809392 A 230,230 0 0 1 538.073909,244.809392 L 462.835328,299.473420 A 137,137 0 0 0 241.164672,299.473420 Z" fill="#204F86" stroke="#FAF6EB" stroke-width="2"/>
+<text x="352.00" y="192.00" font-size="20" font-weight="700" fill="#FFFFFF" text-anchor="middle">童子</text>
+<text x="352.00" y="222.00" font-size="26" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text>
+</g>
+<g data-category="坐骑" data-count="3" data-span="108">
+<path d="M 538.073909,244.809392 A 230,230 0 0 1 423.073909,598.742999 L 394.335328,510.294743 A 137,137 0 0 0 462.835328,299.473420 Z" fill="#B67B16" stroke="#FAF6EB" stroke-width="2"/>
+<text x="526.04" y="431.55" font-size="20" font-weight="700" fill="#FFFFFF" text-anchor="middle">坐骑</text>
+<text x="526.04" y="461.55" font-size="26" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text>
+</g>
+<g data-category="其他所属" data-count="2" data-span="72">
+<path d="M 423.073909,598.742999 A 230,230 0 0 1 165.926091,515.190608 L 241.164672,460.526580 A 137,137 0 0 0 394.335328,510.294743 Z" fill="#356B50" stroke="#FAF6EB" stroke-width="2"/>
+<text x="295.45" y="549.04" font-size="20" font-weight="700" fill="#FFFFFF" text-anchor="middle">其他所属</text>
+<text x="295.45" y="579.04" font-size="26" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
+</g>
+<g data-category="拟制亲缘" data-count="1" data-span="36">
+<path d="M 165.926091,515.190608 A 230,230 0 0 1 122.000000,380.000000 L 215.000000,380.000000 A 137,137 0 0 0 241.164672,460.526580 Z" fill="#B84F29" stroke="#FAF6EB" stroke-width="2"/>
+<text x="177.96" y="431.55" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">拟制亲缘</text>
+<text x="177.96" y="461.55" font-size="26" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
+</g>
+<g data-category="原所属未明" data-count="1" data-span="36">
+<path d="M 122.000000,380.000000 A 230,230 0 0 1 165.926091,244.809392 L 241.164672,299.473420 A 137,137 0 0 0 215.000000,380.000000 Z" fill="#626D59" stroke="#FAF6EB" stroke-width="2"/>
+<text x="177.96" y="313.45" font-size="16" font-weight="600" fill="#FFFFFF" text-anchor="middle">原所属</text>
+<text x="177.96" y="333.45" font-size="16" font-weight="600" fill="#FFFFFF" text-anchor="middle">未明 1</text>
+</g>
+</g>
+<g id="ring-center">
+<circle cx="352" cy="380" r="135" fill="#FAF6EB" stroke="#C9C4B8" stroke-width="1"/>
+<text x="352.00" y="356.00" font-size="30" font-weight="700" fill="#242B2E" text-anchor="middle">西游妖怪</text>
+<text x="352.00" y="395.00" font-size="30" font-weight="700" fill="#242B2E" text-anchor="middle">身份图谱</text>
+<text x="352.00" y="430.00" font-size="18" font-weight="600" fill="#204F86" text-anchor="middle">10 个代表角色</text>
+</g>
+<g id="cause-chart">
+<text x="728.00" y="78.00" font-size="28" font-weight="700" fill="#242B2E" text-anchor="start">下界动因／情境</text>
+<line x1="728" y1="91" x2="1066" y2="91" stroke="#242B2E" stroke-width="2"/>
+<text x="728.00" y="129.00" font-size="20" font-weight="700" fill="#242B2E" text-anchor="start">安排试炼</text>
+<text x="1064.00" y="129.00" font-size="24" font-weight="700" fill="#204F86" text-anchor="end">2</text>
+<text x="728.00" y="154.00" font-size="15" font-weight="400" fill="#242B2E" text-anchor="start">金角、银角</text>
+<rect x="938" y="138" width="20" height="20" rx="3" fill="#204F86" stroke="none" stroke-width="1" data-cause="安排试炼" data-unit="1"/>
+<rect x="963" y="138" width="20" height="20" rx="3" fill="#204F86" stroke="none" stroke-width="1" data-cause="安排试炼" data-unit="1"/>
+<line x1="728" y1="166" x2="1066" y2="166" stroke="#B7B1A5" stroke-width="1"/>
+<text x="728.00" y="191.00" font-size="20" font-weight="700" fill="#242B2E" text-anchor="start">自行离开</text>
+<text x="1064.00" y="191.00" font-size="24" font-weight="700" fill="#204F86" text-anchor="end">2</text>
+<text x="728.00" y="216.00" font-size="15" font-weight="400" fill="#242B2E" text-anchor="start">黄眉、玉兔</text>
+<rect x="938" y="200" width="20" height="20" rx="3" fill="#204F86" stroke="none" stroke-width="1" data-cause="自行离开" data-unit="1"/>
+<rect x="963" y="200" width="20" height="20" rx="3" fill="#204F86" stroke="none" stroke-width="1" data-cause="自行离开" data-unit="1"/>
+<line x1="728" y1="228" x2="1066" y2="228" stroke="#B7B1A5" stroke-width="1"/>
+<text x="728.00" y="253.00" font-size="20" font-weight="700" fill="#242B2E" text-anchor="start">外界契机</text>
+<text x="1064.00" y="253.00" font-size="24" font-weight="700" fill="#204F86" text-anchor="end">2</text>
+<text x="728.00" y="278.00" font-size="15" font-weight="400" fill="#242B2E" text-anchor="start">灵感、赛太岁</text>
+<rect x="938" y="262" width="20" height="20" rx="3" fill="#204F86" stroke="none" stroke-width="1" data-cause="外界契机" data-unit="1"/>
+<rect x="963" y="262" width="20" height="20" rx="3" fill="#204F86" stroke="none" stroke-width="1" data-cause="外界契机" data-unit="1"/>
+<line x1="728" y1="290" x2="1066" y2="290" stroke="#B7B1A5" stroke-width="1"/>
+<text x="728.00" y="315.00" font-size="20" font-weight="700" fill="#242B2E" text-anchor="start">待核／未明</text>
+<text x="1064.00" y="315.00" font-size="24" font-weight="700" fill="#204F86" text-anchor="end">4</text>
+<text x="728.00" y="340.00" font-size="15" font-weight="400" fill="#242B2E" text-anchor="start">青牛、白鹿、大鹏、黑熊</text>
+<rect x="938" y="324" width="20" height="20" rx="3" fill="#D3D4CE" stroke="#777C75" stroke-width="1" data-cause="待核／未明" data-unit="1"/>
+<rect x="963" y="324" width="20" height="20" rx="3" fill="#D3D4CE" stroke="#777C75" stroke-width="1" data-cause="待核／未明" data-unit="1"/>
+<rect x="988" y="324" width="20" height="20" rx="3" fill="#D3D4CE" stroke="#777C75" stroke-width="1" data-cause="待核／未明" data-unit="1"/>
+<rect x="1013" y="324" width="20" height="20" rx="3" fill="#D3D4CE" stroke="#777C75" stroke-width="1" data-cause="待核／未明" data-unit="1"/>
+<text x="728.00" y="375.00" font-size="15" font-weight="500" fill="#555B55" text-anchor="start">外界契机仅表示离开时的情境。</text>
+</g>
+<g id="fate-chart">
+<text x="728.00" y="431.00" font-size="28" font-weight="700" fill="#242B2E" text-anchor="start">最终归宿</text>
+<line x1="728" y1="444" x2="1066" y2="444" stroke="#242B2E" stroke-width="2"/>
+<rect x="728" y="453" width="17" height="17" rx="3" fill="#204F86" stroke="none" stroke-width="1" />
+<text x="756.00" y="468.00" font-size="20" font-weight="600" fill="#242B2E" text-anchor="start">归还所属</text>
+<text x="1064.00" y="468.00" font-size="24" font-weight="700" fill="#204F86" text-anchor="end">8</text>
+<rect x="728" y="497" width="17" height="17" rx="3" fill="#B67B16" stroke="none" stroke-width="1" />
+<text x="756.00" y="512.00" font-size="20" font-weight="600" fill="#242B2E" text-anchor="start">收服任职</text>
+<text x="1064.00" y="512.00" font-size="24" font-weight="700" fill="#B67B16" text-anchor="end">1</text>
+<rect x="728" y="541" width="17" height="17" rx="3" fill="#B84F29" stroke="none" stroke-width="1" />
+<text x="756.00" y="556.00" font-size="20" font-weight="600" fill="#242B2E" text-anchor="start">被如来收服</text>
+<text x="1064.00" y="556.00" font-size="24" font-weight="700" fill="#B84F29" text-anchor="end">1</text>
+<rect x="728" y="596" width="29" height="29" rx="3" fill="#204F86" stroke="none" stroke-width="1" data-fate="归还所属" data-unit="1"/>
+<rect x="761" y="596" width="29" height="29" rx="3" fill="#204F86" stroke="none" stroke-width="1" data-fate="归还所属" data-unit="1"/>
+<rect x="794" y="596" width="29" height="29" rx="3" fill="#204F86" stroke="none" stroke-width="1" data-fate="归还所属" data-unit="1"/>
+<rect x="827" y="596" width="29" height="29" rx="3" fill="#204F86" stroke="none" stroke-width="1" data-fate="归还所属" data-unit="1"/>
+<rect x="860" y="596" width="29" height="29" rx="3" fill="#204F86" stroke="none" stroke-width="1" data-fate="归还所属" data-unit="1"/>
+<rect x="893" y="596" width="29" height="29" rx="3" fill="#204F86" stroke="none" stroke-width="1" data-fate="归还所属" data-unit="1"/>
+<rect x="926" y="596" width="29" height="29" rx="3" fill="#204F86" stroke="none" stroke-width="1" data-fate="归还所属" data-unit="1"/>
+<rect x="959" y="596" width="29" height="29" rx="3" fill="#204F86" stroke="none" stroke-width="1" data-fate="归还所属" data-unit="1"/>
+<rect x="992" y="596" width="29" height="29" rx="3" fill="#B67B16" stroke="none" stroke-width="1" data-fate="收服任职" data-unit="1"/>
+<rect x="1025" y="596" width="29" height="29" rx="3" fill="#B84F29" stroke="none" stroke-width="1" data-fate="被如来收服" data-unit="1"/>
+<text x="728.00" y="651.00" font-size="17" font-weight="500" fill="#242B2E" text-anchor="start">1 格 = 1 个角色</text>
+</g>
+<g id="scope-note">
+<line x1="22" y1="724" x2="1066" y2="724" stroke="#242B2E" stroke-width="1"/>
+<text x="22.00" y="744.00" font-size="15" font-weight="500" fill="#242B2E" text-anchor="start">外圈每单元 36° · 选录 10 个角色（非全书统计） · 证据回目见展示样本表</text>
+</g>
+</g>
+</svg>
