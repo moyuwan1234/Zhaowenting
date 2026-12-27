@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """Rebuild editable geometry and sample count graphics; no image generation.
 
-Run from anywhere: python scripts/build_calibration.py
-Input: 04-展示样本集-V1.0.csv alongside scripts/.
-Output: assets/西游妖怪身份档案-V1.1-精确数据图层.svg and angle CSV.
+Run from anywhere: python 04-设计规范与分项数字资产/数据轨资产/build_calibration.py
+Input: 02-数据集与逻辑定稿/展示样本集-V1.0.csv.
+Output: sibling SVG and 02-数据集与逻辑定稿/环形几何参数-V1.1.csv.
 """
 from collections import Counter
 from pathlib import Path
@@ -11,9 +11,9 @@ from xml.sax.saxutils import escape
 import csv
 import math
 
-ROOT = Path(__file__).resolve().parents[1]
-SOURCE = ROOT / "04-展示样本集-V1.0.csv"
-DEST = ROOT / "assets"
+ROOT = Path(__file__).resolve().parents[2]
+SOURCE = ROOT / "02-数据集与逻辑定稿" / "展示样本集-V1.0.csv"
+DEST = Path(__file__).resolve().parent
 with SOURCE.open(encoding="utf-8-sig", newline="") as source:
     rows = sorted(csv.DictReader(source), key=lambda x: int(x["轮盘顺序"]))
 assert len(rows) == 10 and len({r["原始编号"] for r in rows}) == 10
@@ -159,7 +159,7 @@ parts += [label(X, 651, "1 格 = 1 个角色", 17, INK, 500), '</g>',
 DEST.mkdir(exist_ok=True)
 svg_path = DEST / "西游妖怪身份档案-V1.1-精确数据图层.svg"
 svg_path.write_text("\n".join(parts)+"\n", encoding="utf-8")
-with (ROOT/"04-环形几何参数-V1.1.csv").open("w", encoding="utf-8-sig", newline="") as f:
+with (ROOT/"02-数据集与逻辑定稿"/"环形几何参数-V1.1.csv").open("w", encoding="utf-8-sig", newline="") as f:
     writer = csv.writer(f)
     writer.writerow(["原始编号","图面名称","展示身份组","起始角度°","结束角度°","扇区角度°","中心角度°"])
     writer.writerows(angles)
