@@ -1,0 +1,5 @@
+"record_id","record_kind","field_id","label","value_or_unit","source_observation","evidence_status","source_reference"
+"08-CASE-0001-01","overlay","compass","方位","方向","天球方向箭头","F-公开来源图文/描述","https://science.nasa.gov/asset/webb/digel-cloud-2s-compass-image/"
+"08-CASE-0001-02","overlay","scale","比例尺","光年/角秒","双单位标注","F-公开来源图文/描述","https://science.nasa.gov/asset/webb/digel-cloud-2s-compass-image/"
+"08-CASE-0001-03","overlay","filter_key","滤镜对应颜色","类别","颜色键","F-公开来源图文/描述","https://science.nasa.gov/asset/webb/digel-cloud-2s-compass-image/"
+"08-CASE-0001-04","layer","image","NIRCam与MIRI影像","图像","主证据","F-公开来源图文/描述","https://science.nasa.gov/asset/webb/digel-cloud-2s-compass-image/"

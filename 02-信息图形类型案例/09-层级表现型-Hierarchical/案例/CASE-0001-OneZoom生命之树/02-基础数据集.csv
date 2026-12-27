@@ -1,0 +1,4 @@
+"record_id","record_kind","field_id","label","value_or_unit","source_observation","evidence_status","source_reference"
+"09-CASE-0001-01","entity","leaf","物种","节点","叶端","F-公开来源图文/描述","https://www.onezoom.org/"
+"09-CASE-0001-02","entity","branch","亲缘分支","边","共同祖先关系","F-公开来源图文/描述","https://www.onezoom.org/"
+"09-CASE-0001-03","action","zoom","放大局部","交互","不同层级细节","F-公开来源图文/描述","https://www.onezoom.org/"

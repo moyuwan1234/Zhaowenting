@@ -1,0 +1,5 @@
+"record_id","record_kind","field_id","label","value_or_unit","source_observation","evidence_status","source_reference"
+"03-CASE-0001-01","event","present","当代","左端","图注","F-公开来源图文/描述","https://science.nasa.gov/asset/hubble/universe-timeline/"
+"03-CASE-0001-02","event","big_bang","宇宙大爆炸","右端","图注","F-公开来源图文/描述","https://science.nasa.gov/asset/hubble/universe-timeline/"
+"03-CASE-0001-03","object","GN-z11","近最早恒星形成时期的标记","靠早期","图注","F-公开来源图文/描述","https://science.nasa.gov/asset/hubble/universe-timeline/"
+"03-CASE-0001-04","object","previous_record","此前记录保持者","图示位置","图注","F-公开来源图文/描述","https://science.nasa.gov/asset/hubble/universe-timeline/"

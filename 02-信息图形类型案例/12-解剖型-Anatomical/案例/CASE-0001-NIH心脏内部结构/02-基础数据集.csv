@@ -1,0 +1,5 @@
+"record_id","record_kind","field_id","label","value_or_unit","source_observation","evidence_status","source_reference"
+"12-CASE-0001-01","chamber","RA","右心房","部件","心脏四腔之一","F-公开来源图文/描述","https://www.nhlbi.nih.gov/health/heart/anatomy"
+"12-CASE-0001-02","chamber","RV","右心室","部件","心脏四腔之一","F-公开来源图文/描述","https://www.nhlbi.nih.gov/health/heart/anatomy"
+"12-CASE-0001-03","chamber","LA","左心房","部件","心脏四腔之一","F-公开来源图文/描述","https://www.nhlbi.nih.gov/health/heart/anatomy"
+"12-CASE-0001-04","chamber","LV","左心室","部件","心脏四腔之一","F-公开来源图文/描述","https://www.nhlbi.nih.gov/health/heart/anatomy"

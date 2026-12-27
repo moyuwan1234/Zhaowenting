@@ -1,0 +1,5 @@
+"record_id","record_kind","field_id","label","value_or_unit","source_observation","evidence_status","source_reference"
+"10-CASE-0001-01","series","annual","年度距平","温度距平","细红线","F-公开来源图文/描述","https://science.nasa.gov/earth/earth-observatory/global-temperature-anomaly-18802013-82908/"
+"10-CASE-0001-02","series","smooth","五年滑动平均","温度距平","粗红线","F-公开来源图文/描述","https://science.nasa.gov/earth/earth-observatory/global-temperature-anomaly-18802013-82908/"
+"10-CASE-0001-03","period","baseline","1951–1980","年","基准期","F-公开来源图文/描述","https://science.nasa.gov/earth/earth-observatory/global-temperature-anomaly-18802013-82908/"
+"10-CASE-0001-04","period","coverage","1880–2013","年","图示范围","F-公开来源图文/描述","https://science.nasa.gov/earth/earth-observatory/global-temperature-anomaly-18802013-82908/"

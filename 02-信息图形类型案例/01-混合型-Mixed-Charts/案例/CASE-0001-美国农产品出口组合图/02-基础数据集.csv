@@ -1,0 +1,4 @@
+"record_id","record_kind","field_id","label","value_or_unit","source_observation","evidence_status","source_reference"
+"01-CASE-0001-01","module","commodity_bar","商品/金额","十亿美元","横向柱长，商品类别","F-公开来源图文/描述","https://www.census.gov/content/dam/Census/newsroom/press-kits/2016/goldschmidt_international_trade.pdf#page=16"
+"01-CASE-0001-02","module","soybean_state_pie","大豆州别构成","十亿美元","角度、州名称","F-公开来源图文/描述","https://www.census.gov/content/dam/Census/newsroom/press-kits/2016/goldschmidt_international_trade.pdf#page=16"
+"01-CASE-0001-03","scope","2013","统计年","年","同一时间范围","F-公开来源图文/描述","https://www.census.gov/content/dam/Census/newsroom/press-kits/2016/goldschmidt_international_trade.pdf#page=16"

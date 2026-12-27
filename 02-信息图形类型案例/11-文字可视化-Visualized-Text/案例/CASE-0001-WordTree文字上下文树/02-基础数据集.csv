@@ -1,0 +1,4 @@
+"record_id","record_kind","field_id","label","value_or_unit","source_observation","evidence_status","source_reference"
+"11-CASE-0001-01","root","if_love","if love","查询短语","论文图1","F-公开来源图文/描述","https://www.cg.tuwien.ac.at/courses/InfoVis/HallOfFame/2011/Gruppe05/Homepage/Paper/wordtree-paper-wattenberg.pdf#page=2"
+"11-CASE-0001-02","encoding","branch","词语后续分支","关系","共享前缀后分叉","F-公开来源图文/描述","https://www.cg.tuwien.ac.at/courses/InfoVis/HallOfFame/2011/Gruppe05/Homepage/Paper/wordtree-paper-wattenberg.pdf#page=2"
+"11-CASE-0001-03","encoding","font_size","词频平方根","相对字号","论文方法说明","F-公开来源图文/描述","https://www.cg.tuwien.ac.at/courses/InfoVis/HallOfFame/2011/Gruppe05/Homepage/Paper/wordtree-paper-wattenberg.pdf#page=2"

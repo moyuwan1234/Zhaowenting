@@ -1,0 +1,5 @@
+"record_id","record_kind","field_id","label","value_or_unit","source_observation","evidence_status","source_reference"
+"16-CASE-0001-01","part","surface","地表","空间层","示意剖块","F-公开来源图文/描述","https://pubs.usgs.gov/fs/2017/3027/fs20173027.pdf#page=3"
+"16-CASE-0001-02","part","unconfined","非承压含水层","空间层","图2","F-公开来源图文/描述","https://pubs.usgs.gov/fs/2017/3027/fs20173027.pdf#page=3"
+"16-CASE-0001-03","part","fault","断层","空间构造","图2","F-公开来源图文/描述","https://pubs.usgs.gov/fs/2017/3027/fs20173027.pdf#page=3"
+"16-CASE-0001-04","encoding","flow","地下水流向","有向关系","蓝色箭头","F-公开来源图文/描述","https://pubs.usgs.gov/fs/2017/3027/fs20173027.pdf#page=3"

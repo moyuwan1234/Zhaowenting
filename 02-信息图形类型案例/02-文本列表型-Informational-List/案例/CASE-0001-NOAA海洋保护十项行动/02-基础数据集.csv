@@ -1,0 +1,5 @@
+"record_id","record_kind","field_id","label","value_or_unit","source_observation","evidence_status","source_reference"
+"02-CASE-0001-01","group","home","居家","3项","原页1–3","F-公开来源图文/描述","https://oceanservice.noaa.gov/ocean/help-our-ocean.html"
+"02-CASE-0001-02","group","town","城镇","3项","原页4–6","F-公开来源图文/描述","https://oceanservice.noaa.gov/ocean/help-our-ocean.html"
+"02-CASE-0001-03","group","water","水上","3项","原页7–9","F-公开来源图文/描述","https://oceanservice.noaa.gov/ocean/help-our-ocean.html"
+"02-CASE-0001-04","group","anywhere","任何地点","1项","原页10","F-公开来源图文/描述","https://oceanservice.noaa.gov/ocean/help-our-ocean.html"

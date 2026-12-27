@@ -1,0 +1,6 @@
+"record_id","record_kind","field_id","label","value_or_unit","source_observation","evidence_status","source_reference"
+"05-CASE-0001-01","flux","evaporation","水面到大气","方向","蒸发","F-公开来源图文/描述","https://www.usgs.gov/media/images/water-cycle"
+"05-CASE-0001-02","flux","precipitation","大气到地表","方向","降水","F-公开来源图文/描述","https://www.usgs.gov/media/images/water-cycle"
+"05-CASE-0001-03","flux","runoff","地表至水体","方向","径流","F-公开来源图文/描述","https://www.usgs.gov/media/images/water-cycle"
+"05-CASE-0001-04","flux","infiltration","地表到地下","方向","入渗","F-公开来源图文/描述","https://www.usgs.gov/media/images/water-cycle"
+"05-CASE-0001-05","pool","groundwater","地下储存","状态","含水层","F-公开来源图文/描述","https://www.usgs.gov/media/images/water-cycle"

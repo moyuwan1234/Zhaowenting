@@ -1,0 +1,4 @@
+"record_id","record_kind","field_id","label","value_or_unit","source_observation","evidence_status","source_reference"
+"07-CASE-0001-01","pattern","segment","线路段","拓扑","水平/垂直/45度斜线","F-公开来源图文/描述","https://shop.ltmuseum.co.uk/products/harry-beck-underground-map-1933"
+"07-CASE-0001-02","pattern","station","普通站","节点","等距感非实际距离","F-公开来源图文/描述","https://shop.ltmuseum.co.uk/products/harry-beck-underground-map-1933"
+"07-CASE-0001-03","pattern","interchange","换乘站","节点","菱形标志（1933图）","F-公开来源图文/描述","https://shop.ltmuseum.co.uk/products/harry-beck-underground-map-1933"
