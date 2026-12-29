@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>格式塔动态刺激｜赵文庭</title>
+<style>*{box-sizing:border-box}body{font:16px/1.6 system-ui,"Microsoft YaHei",sans-serif;background:#faf8f1;color:#243b38;margin:0}main{max-width:780px;margin:32px auto;padding:24px}h1{font-size:28px;margin:0 0 8px}p{margin:8px 0 18px}label{display:inline-flex;align-items:center;gap:8px;margin:0 12px 12px 0}select,button{font:inherit;background:#fffefa;color:#243b38;border:1px solid #a4b3ac;border-radius:6px;padding:7px 12px}button{cursor:pointer}button:disabled{opacity:.5;cursor:default}#start{background:#367a78;color:white}button:focus-visible,select:focus-visible{outline:3px solid #d5a451;outline-offset:3px}svg{display:block;width:100%;max-width:620px;margin:auto;background:#fffefa;border:1px solid #cedad3;border-radius:12px}.controls{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}.small{font-size:14px;color:#465c57}#status{font-variant-numeric:tabular-nums}</style></head>
+<body><main><h1>动态知觉刺激</h1><p>共同命运律 / 同步律 · 观察四个编号圆点，播放结束后记录自然分组。</p>
+<label>原则 <select id="rule"><option value="G04">G04 共同命运律</option><option value="G07">G07 同步律</option></select></label><label>条件 <select id="cond"><option>A</option><option>B</option></select></label>
+<svg id="stage" viewBox="0 0 420 310" role="img" aria-label="四个编号圆点的动态刺激；可在下方开始、暂停或重置"><g id="points"></g></svg>
+<div class="controls"><button id="start">播放</button><button id="pause" disabled>暂停</button><button id="reset">重置</button><span id="status" aria-live="off">0.0 / 8.0 秒</span></div><p id="notice" class="small" role="status">未开始。每次播放最多8秒，缓慢运动或颜色变化，不自动播放、不联网、不采集回答。感到不适可暂停或关闭。</p>
+<p class="small">设计参数：4秒周期、8秒观测；G04 位移 24 SVG 单位，G07 固定位置缓慢改变颜色。教师讲解图与本刺激分开。赵文庭 3230608318 · 未经受试者验证。</p></main>
+<script>
+'use strict';
+const base=[[120,85],[300,85],[120,225],[300,225]];
+const vectors={A:[[1,0],[-1,0],[1,0],[-1,0]],B:[[1,0],[-1,0],[0,1],[0,-1]]};
+const phases={A:[0,180,0,180],B:[0,0,180,180]};
+const low=[196,219,208],high=[54,122,120];
+function state(rule,cond,t,i){
+ const [x,y]=base[i],a=2*Math.PI*t/4;
+ if(rule==='G04'){const [vx,vy]=vectors[cond][i],s=24*Math.sin(a);return [x+vx*s,y+vy*s,'#367A78'];}
+ const f=(1+Math.cos(a+phases[cond][i]*Math.PI/180))/2;
+ return [x,y,'rgb('+low.map((v,j)=>Math.round(v+(high[j]-v)*f)).join(',')+')'];
+}
+const $=id=>document.getElementById(id),ns='http://www.w3.org/2000/svg',points=base.map((_,i)=>{
+ const g=document.createElementNS(ns,'g'),c=document.createElementNS(ns,'circle'),label=document.createElementNS(ns,'text');
+ c.setAttribute('r','18');c.setAttribute('stroke','#367A78');c.setAttribute('stroke-width','1');
+ label.setAttribute('y','38');label.setAttribute('text-anchor','middle');label.setAttribute('fill','#243B38');label.setAttribute('font-size','17');label.textContent=i+1;g.append(c,label);$('points').append(g);return [g,c];
+});
+let elapsed=0,running=false,last=null,raf=0;
+const reduced=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+function draw(){points.forEach(([g,c],i)=>{const [x,y,fill]=state($('rule').value,$('cond').value,elapsed,i);g.setAttribute('transform','translate('+x+' '+y+')');c.setAttribute('fill',fill);});$('status').textContent=elapsed.toFixed(1)+' / 8.0 秒';}
+function buttons(){$('start').disabled=running;$('pause').disabled=!running;$('start').textContent=elapsed>=8?'重新播放':elapsed>0?'继续播放':'播放';}
+function stop(message){running=false;last=null;cancelAnimationFrame(raf);buttons();$('notice').textContent=message;}
+function tick(now){if(!running)return;if(last!==null)elapsed=Math.min(8,elapsed+(now-last)/1000);last=now;draw();if(elapsed>=8){stop('播放完成。请记录你的自然分组或不确定回答。');return;}raf=requestAnimationFrame(tick);}
+function reset(){stop(reduced?'已重置。系统偏好减少动态效果；如愿意观看，请手动播放。':'已重置。选择条件后主动播放。');elapsed=0;draw();buttons();}
+$('start').addEventListener('click',()=>{if(running)return;if(elapsed>=8)elapsed=0;running=true;last=null;buttons();$('notice').textContent='正在播放；可随时暂停或重置。';raf=requestAnimationFrame(tick);});
+$('pause').addEventListener('click',()=>stop('已暂停。'));$('reset').addEventListener('click',reset);$('rule').addEventListener('change',reset);$('cond').addEventListener('change',reset);
+document.addEventListener('visibilitychange',()=>{if(document.hidden&&running)stop('页面不可见，暂停播放。');});reset();
+</script></body></html>

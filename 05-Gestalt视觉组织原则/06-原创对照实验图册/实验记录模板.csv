@@ -1,0 +1,1 @@
+participant_id,rule_id,condition,order,display_scale,duration_ms,response_raw,response_code,truth,correctness,group_match,response_time_ms,reason,validity,exclusion_reason,notes
