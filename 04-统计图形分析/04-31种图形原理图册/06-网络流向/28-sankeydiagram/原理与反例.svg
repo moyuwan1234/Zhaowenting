@@ -1,0 +1,235 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="921.6pt" height="385.2pt" viewBox="0 0 921.6 385.2" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Zhaowenting independent teaching atlas</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 385.2 
+L 921.6 385.2 
+L 921.6 0 
+L 0 0 
+z
+" style="fill: #faf8f1"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 117.323652 284.1813 
+C 240.340299 284.1813 250.591686 284.1813 373.608332 284.1813 
+L 373.608332 209.0673 
+C 250.591686 209.0673 240.340299 209.0673 117.323652 209.0673 
+z
+" clip-path="url(#p079914392b)" style="fill: #367a78; opacity: 0.62"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 117.323652 209.0673 
+C 240.340299 209.0673 250.591686 155.2356 373.608332 155.2356 
+L 373.608332 130.1976 
+C 250.591686 130.1976 240.340299 184.0293 117.323652 184.0293 
+z
+" clip-path="url(#p079914392b)" style="fill: #367a78; opacity: 0.62"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 117.323652 167.7546 
+C 240.340299 167.7546 250.591686 209.0673 373.608332 209.0673 
+L 373.608332 171.5103 
+C 250.591686 171.5103 240.340299 130.1976 117.323652 130.1976 
+z
+" clip-path="url(#p079914392b)" style="fill: #d5a451; opacity: 0.62"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 117.323652 130.1976 
+C 240.340299 130.1976 250.591686 130.1976 373.608332 130.1976 
+L 373.608332 117.6786 
+C 250.591686 117.6786 240.340299 117.6786 117.323652 117.6786 
+z
+" clip-path="url(#p079914392b)" style="fill: #d5a451; opacity: 0.62"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 107.947383 284.1813 
+L 117.323652 284.1813 
+L 117.323652 184.0293 
+L 107.947383 184.0293 
+z
+" clip-path="url(#p079914392b)" style="fill: #243b38"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 107.947383 167.7546 
+L 117.323652 167.7546 
+L 117.323652 117.6786 
+L 107.947383 117.6786 
+z
+" clip-path="url(#p079914392b)" style="fill: #243b38"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 373.608332 284.1813 
+L 382.984601 284.1813 
+L 382.984601 171.5103 
+L 373.608332 171.5103 
+z
+" clip-path="url(#p079914392b)" style="fill: #243b38"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 373.608332 155.2356 
+L 382.984601 155.2356 
+L 382.984601 117.6786 
+L 373.608332 117.6786 
+z
+" clip-path="url(#p079914392b)" style="fill: #243b38"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 10px; font-family: 'Noto Sans CJK SC', 'DejaVu Sans'; fill: #243b38" transform="translate(99.054815 231.018737)">A</text>
+    <text style="font-size: 10px; font-family: 'Noto Sans CJK SC', 'DejaVu Sans'; fill: #243b38" transform="translate(99.584503 242.860613)">8</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 10px; font-family: 'Noto Sans CJK SC', 'DejaVu Sans'; fill: #243b38" transform="translate(98.56419 139.630037)">B</text>
+    <text style="font-size: 10px; font-family: 'Noto Sans CJK SC', 'DejaVu Sans'; fill: #243b38" transform="translate(99.584503 151.471912)">4</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 10px; font-family: 'Noto Sans CJK SC', 'DejaVu Sans'; fill: #243b38" transform="translate(385.484939 224.759237)">X</text>
+    <text style="font-size: 10px; font-family: 'Noto Sans CJK SC', 'DejaVu Sans'; fill: #243b38" transform="translate(385.484939 236.601112)">9</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 10px; font-family: 'Noto Sans CJK SC', 'DejaVu Sans'; fill: #243b38" transform="translate(385.484939 133.370537)">Y</text>
+    <text style="font-size: 10px; font-family: 'Noto Sans CJK SC', 'DejaVu Sans'; fill: #243b38" transform="translate(385.484939 145.212412)">3</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_10">
+    <path d="M 575.479399 284.1813 
+C 698.496045 284.1813 708.747433 284.1813 831.764079 284.1813 
+L 831.764079 239.1129 
+C 708.747433 239.1129 698.496045 209.0673 575.479399 209.0673 
+z
+" clip-path="url(#pd9a3d1839f)" style="fill: #367a78; opacity: 0.62"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 575.479399 209.0673 
+C 698.496045 209.0673 708.747433 155.2356 831.764079 155.2356 
+L 831.764079 140.2128 
+C 708.747433 140.2128 698.496045 184.0293 575.479399 184.0293 
+z
+" clip-path="url(#pd9a3d1839f)" style="fill: #367a78; opacity: 0.62"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 575.479399 167.7546 
+C 698.496045 167.7546 708.747433 209.0673 831.764079 209.0673 
+L 831.764079 186.5331 
+C 708.747433 186.5331 698.496045 130.1976 575.479399 130.1976 
+z
+" clip-path="url(#pd9a3d1839f)" style="fill: #d5a451; opacity: 0.62"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 575.479399 130.1976 
+C 698.496045 130.1976 708.747433 130.1976 831.764079 130.1976 
+L 831.764079 122.6862 
+C 708.747433 122.6862 698.496045 117.6786 575.479399 117.6786 
+z
+" clip-path="url(#pd9a3d1839f)" style="fill: #d5a451; opacity: 0.62"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 566.10313 284.1813 
+L 575.479399 284.1813 
+L 575.479399 184.0293 
+L 566.10313 184.0293 
+z
+" clip-path="url(#pd9a3d1839f)" style="fill: #243b38"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 566.10313 167.7546 
+L 575.479399 167.7546 
+L 575.479399 117.6786 
+L 566.10313 117.6786 
+z
+" clip-path="url(#pd9a3d1839f)" style="fill: #243b38"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 831.764079 284.1813 
+L 841.140348 284.1813 
+L 841.140348 171.5103 
+L 831.764079 171.5103 
+z
+" clip-path="url(#pd9a3d1839f)" style="fill: #243b38"/>
+   </g>
+   <g id="patch_17">
+    <path d="M 831.764079 155.2356 
+L 841.140348 155.2356 
+L 841.140348 117.6786 
+L 831.764079 117.6786 
+z
+" clip-path="url(#pd9a3d1839f)" style="fill: #243b38"/>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 10px; font-family: 'Noto Sans CJK SC', 'DejaVu Sans'; fill: #243b38" transform="translate(557.210562 231.018737)">A</text>
+    <text style="font-size: 10px; font-family: 'Noto Sans CJK SC', 'DejaVu Sans'; fill: #243b38" transform="translate(557.74025 242.860613)">8</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 10px; font-family: 'Noto Sans CJK SC', 'DejaVu Sans'; fill: #243b38" transform="translate(556.719937 139.630037)">B</text>
+    <text style="font-size: 10px; font-family: 'Noto Sans CJK SC', 'DejaVu Sans'; fill: #243b38" transform="translate(557.74025 151.471912)">4</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 10px; font-family: 'Noto Sans CJK SC', 'DejaVu Sans'; fill: #243b38" transform="translate(843.640686 224.759237)">X</text>
+    <text style="font-size: 10px; font-family: 'Noto Sans CJK SC', 'DejaVu Sans'; fill: #243b38" transform="translate(843.640686 236.601112)">9</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 10px; font-family: 'Noto Sans CJK SC', 'DejaVu Sans'; fill: #243b38" transform="translate(843.640686 133.370537)">Y</text>
+    <text style="font-size: 10px; font-family: 'Noto Sans CJK SC', 'DejaVu Sans'; fill: #243b38" transform="translate(843.640686 145.212412)">3</text>
+   </g>
+  </g>
+  <g id="line2d_1">
+   <path d="M 41.472 60.4764 
+L 880.128 60.4764 
+" style="fill: none; stroke: #d6dfd7; stroke-linecap: square"/>
+  </g>
+  <g id="text_9">
+   <text style="font-weight: 700; font-size: 23px; font-family: 'Noto Sans CJK SC', 'DejaVu Sans'; text-anchor: start; fill: #243b38" x="41.472" y="23.8824" transform="rotate(-0 41.472 23.8824)">28  桑基图</text>
+  </g>
+  <g id="text_10">
+   <text style="font-size: 11px; font-family: 'Noto Sans CJK SC', 'DejaVu Sans'; text-anchor: end; fill: #647976" x="880.128" y="22.7268" transform="rotate(-0 880.128 22.7268)">sankeydiagram</text>
+  </g>
+  <g id="text_11">
+   <text style="font-size: 12px; font-family: 'Noto Sans CJK SC', 'DejaVu Sans'; text-anchor: start; fill: #647976" x="41.472" y="48.15" transform="rotate(-0 41.472 48.15)">流量从来源节点分配到目标节点</text>
+  </g>
+  <g id="text_12">
+   <text style="font-weight: 700; font-size: 13px; font-family: 'Noto Sans CJK SC', 'DejaVu Sans'; text-anchor: start; fill: #367a78" x="82.944" y="80.1216" transform="rotate(-0 82.944 80.1216)">A  正确表达</text>
+  </g>
+  <g id="text_13">
+   <text style="font-weight: 700; font-size: 13px; font-family: 'Noto Sans CJK SC', 'DejaVu Sans'; text-anchor: start; fill: #b95d3f" x="516.096" y="80.1216" transform="rotate(-0 516.096 80.1216)">B  误用示例（勿采用）</text>
+  </g>
+  <g id="text_14">
+   <text style="font-size: 10.5px; font-family: 'Noto Sans CJK SC', 'DejaVu Sans'; text-anchor: start; fill: #367a78" x="82.944" y="344.754" transform="rotate(-0 82.944 344.754)">同一流带两端同宽：总流12</text>
+  </g>
+  <g id="text_15">
+   <text style="font-size: 10.5px; font-family: 'Noto Sans CJK SC', 'DejaVu Sans'; text-anchor: start; fill: #b95d3f" x="516.096" y="344.754" transform="rotate(-0 516.096 344.754)">右端缩小，同一流量不守恒</text>
+  </g>
+  <g id="text_16">
+   <text style="font-size: 9px; font-family: 'Noto Sans CJK SC', 'DejaVu Sans'; text-anchor: start; fill: #647976" x="41.472" y="367.866" transform="rotate(-0 41.472 367.866)">教学模拟数据 · 两图共用数据或明确标注变换；非真实调查、非软件运行截图。</text>
+  </g>
+  <g id="text_17">
+   <text style="font-size: 9px; font-family: 'Noto Sans CJK SC', 'DejaVu Sans'; text-anchor: end; fill: #647976" x="880.128" y="367.866" transform="rotate(-0 880.128 367.866)">ZHAOWENTING / STAT LAB</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p079914392b">
+   <rect x="82.944" y="100.152" width="334.420253" height="200.304"/>
+  </clipPath>
+  <clipPath id="pd9a3d1839f">
+   <rect x="541.099747" y="100.152" width="334.420253" height="200.304"/>
+  </clipPath>
+ </defs>
+</svg>

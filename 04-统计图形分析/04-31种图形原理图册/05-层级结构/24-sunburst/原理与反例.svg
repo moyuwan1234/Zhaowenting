@@ -1,0 +1,267 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="921.6pt" height="385.2pt" viewBox="0 0 921.6 385.2" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Zhaowenting independent teaching atlas</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 385.2 
+L 921.6 385.2 
+L 921.6 0 
+L 0 0 
+z
+" style="fill: #faf8f1"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 209.678178 223.6728 
+C 213.779953 230.777284 219.680843 236.678173 226.785327 240.779949 
+C 233.889811 244.881725 241.950575 247.0416 250.154127 247.0416 
+C 258.357678 247.0416 266.418443 244.881725 273.522927 240.779949 
+C 280.627411 236.678173 286.5283 230.777284 290.630075 223.6728 
+C 294.731851 216.568316 296.891727 208.507552 296.891727 200.304 
+C 296.891727 192.100448 294.731851 184.039684 290.630075 176.9352 
+C 286.5283 169.830716 280.627411 163.929827 273.522927 159.828051 
+C 266.418443 155.726275 258.357678 153.5664 250.154127 153.5664 
+L 250.154127 178.6044 
+C 253.962918 178.6044 257.705416 179.607199 261.003927 181.511595 
+C 264.302437 183.415991 267.042136 186.15569 268.946531 189.4542 
+C 270.850927 192.75271 271.853727 196.495208 271.853727 200.304 
+C 271.853727 204.112792 270.850927 207.85529 268.946531 211.1538 
+C 267.042136 214.45231 264.302437 217.192009 261.003927 219.096405 
+C 257.705416 221.000801 253.962918 222.0036 250.154127 222.0036 
+C 246.345335 222.0036 242.602837 221.000801 239.304327 219.096405 
+C 236.005816 217.192009 233.266118 214.45231 231.361722 211.1538 
+z
+" clip-path="url(#p516bab5601)" style="fill: #367a78; stroke: #fffefa; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 250.154127 153.5664 
+C 241.950575 153.5664 233.889811 155.726275 226.785327 159.828051 
+C 219.680843 163.929827 213.779953 169.830716 209.678178 176.9352 
+C 205.576402 184.039684 203.416527 192.100448 203.416527 200.304 
+C 203.416527 208.507552 205.576402 216.568316 209.678178 223.6728 
+L 231.361722 211.1538 
+C 229.457326 207.85529 228.454527 204.112792 228.454527 200.304 
+C 228.454527 196.495208 229.457326 192.75271 231.361722 189.4542 
+C 233.266118 186.15569 236.005816 183.415991 239.304327 181.511595 
+C 242.602837 179.607199 246.345335 178.6044 250.154127 178.6044 
+z
+" clip-path="url(#p516bab5601)" style="fill: #557b9a; stroke: #fffefa; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 250.154127 283.764 
+C 272.280606 283.764 293.523475 274.964915 309.169259 259.319132 
+C 324.815042 243.673349 333.614127 222.430479 333.614127 200.304 
+C 333.614127 178.177521 324.815042 156.934651 309.169259 141.288868 
+C 293.523475 125.643085 272.280606 116.844 250.154127 116.844 
+L 250.154127 153.5664 
+C 262.544955 153.5664 274.440962 158.493887 283.2026 167.255526 
+C 291.964239 176.017165 296.891727 187.913172 296.891727 200.304 
+C 296.891727 212.694828 291.964239 224.590835 283.2026 233.352474 
+C 274.440962 242.114113 262.544955 247.0416 250.154127 247.0416 
+z
+" clip-path="url(#p516bab5601)" style="fill: #367a78; stroke: #fffefa; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 177.875646 242.034 
+C 185.200246 254.720579 195.737548 265.257881 208.424127 272.58248 
+C 221.110705 279.90708 235.504927 283.764 250.154127 283.764 
+L 250.154127 247.0416 
+C 241.950575 247.0416 233.889811 244.881725 226.785327 240.779949 
+C 219.680843 236.678173 213.779953 230.777284 209.678178 223.6728 
+z
+" clip-path="url(#p516bab5601)" style="fill: #d5a451; stroke: #fffefa; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 208.424127 128.02552 
+C 189.262034 139.088759 175.264711 157.330425 169.537957 178.702962 
+C 163.811203 200.0755 166.812407 222.871907 177.875646 242.034 
+L 209.678178 223.6728 
+C 203.482764 212.942028 201.802089 200.17604 205.009072 188.207419 
+C 208.216054 176.238798 216.054555 166.023465 226.785327 159.828051 
+z
+" clip-path="url(#p516bab5601)" style="fill: #557b9a; stroke: #fffefa; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 250.154127 116.844 
+C 242.860484 116.844 235.598207 117.800097 228.553089 119.687831 
+C 221.507971 121.575564 214.740607 124.378698 208.424127 128.02552 
+L 226.785327 159.828051 
+C 230.322555 157.785831 234.112279 156.216076 238.057546 155.158945 
+C 242.002812 154.101814 246.069687 153.5664 250.154127 153.5664 
+z
+" clip-path="url(#p516bab5601)" style="fill: #b95d3f; stroke: #fffefa; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Noto Sans CJK SC', 'DejaVu Sans'; text-anchor: middle; fill: #fffefa" x="280.511088" y="220.745444" transform="rotate(-0 280.511088 220.745444)">A</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Noto Sans CJK SC', 'DejaVu Sans'; text-anchor: middle; fill: #fffefa" x="219.797165" y="185.692244" transform="rotate(-0 219.797165 185.692244)">B</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 9px; font-family: 'Noto Sans CJK SC', 'DejaVu Sans'; fill: #fffefa" transform="translate(310.019567 197.526094)">A1</text>
+    <text style="font-size: 9px; font-family: 'Noto Sans CJK SC', 'DejaVu Sans'; fill: #fffefa" transform="translate(312.755427 208.183781)">6</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 9px; font-family: 'Noto Sans CJK SC', 'DejaVu Sans'; fill: #243b38" transform="translate(212.371367 253.903308)">A2</text>
+    <text style="font-size: 9px; font-family: 'Noto Sans CJK SC', 'DejaVu Sans'; fill: #243b38" transform="translate(215.107227 264.560996)">2</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 9px; font-family: 'Noto Sans CJK SC', 'DejaVu Sans'; fill: #fffefa" transform="translate(181.819374 180.677284)">B1</text>
+    <text style="font-size: 9px; font-family: 'Noto Sans CJK SC', 'DejaVu Sans'; fill: #fffefa" transform="translate(184.776014 191.334972)">3</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 9px; font-family: 'Noto Sans CJK SC', 'DejaVu Sans'; fill: #fffefa" transform="translate(227.851177 134.645482)">B2</text>
+    <text style="font-size: 9px; font-family: 'Noto Sans CJK SC', 'DejaVu Sans'; fill: #fffefa" transform="translate(230.807817 145.303169)">1</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_8">
+    <path d="M 708.309873 247.0416 
+C 720.700702 247.0416 732.596709 242.114113 741.358347 233.352474 
+C 750.119986 224.590835 755.047473 212.694828 755.047473 200.304 
+C 755.047473 187.913172 750.119986 176.017165 741.358347 167.255526 
+C 732.596709 158.493887 720.700702 153.5664 708.309873 153.5664 
+L 708.309873 178.6044 
+C 714.062758 178.6044 719.585904 180.892162 723.653808 184.960066 
+C 727.721711 189.027969 730.009473 194.551115 730.009473 200.304 
+C 730.009473 206.056885 727.721711 211.580031 723.653808 215.647934 
+C 719.585904 219.715838 714.062758 222.0036 708.309873 222.0036 
+z
+" clip-path="url(#p7fd24381cf)" style="fill: #367a78; stroke: #fffefa; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 708.309873 153.5664 
+C 695.919045 153.5664 684.023038 158.493887 675.2614 167.255526 
+C 666.499761 176.017165 661.572273 187.913172 661.572273 200.304 
+C 661.572273 212.694828 666.499761 224.590835 675.2614 233.352474 
+C 684.023038 242.114113 695.919045 247.0416 708.309873 247.0416 
+L 708.309873 222.0036 
+C 702.556989 222.0036 697.033843 219.715838 692.965939 215.647934 
+C 688.898035 211.580031 686.610273 206.056885 686.610273 200.304 
+C 686.610273 194.551115 688.898035 189.027969 692.965939 184.960066 
+C 697.033843 180.892162 702.556989 178.6044 708.309873 178.6044 
+z
+" clip-path="url(#p7fd24381cf)" style="fill: #557b9a; stroke: #fffefa; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 791.769873 200.304 
+C 791.769873 178.177521 782.970789 156.934651 767.325005 141.288868 
+C 751.679222 125.643085 730.436352 116.844 708.309873 116.844 
+L 708.309873 153.5664 
+C 720.700702 153.5664 732.596709 158.493887 741.358347 167.255526 
+C 750.119986 176.017165 755.047473 187.913172 755.047473 200.304 
+z
+" clip-path="url(#p7fd24381cf)" style="fill: #367a78; stroke: #fffefa; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 708.309873 283.764 
+C 730.436352 283.764 751.679222 274.964915 767.325005 259.319132 
+C 782.970789 243.673349 791.769873 222.430479 791.769873 200.304 
+L 755.047473 200.304 
+C 755.047473 212.694828 750.119986 224.590835 741.358347 233.352474 
+C 732.596709 242.114113 720.700702 247.0416 708.309873 247.0416 
+z
+" clip-path="url(#p7fd24381cf)" style="fill: #d5a451; stroke: #fffefa; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 624.849873 200.304 
+C 624.849873 222.430479 633.648958 243.673349 649.294741 259.319132 
+C 664.940525 274.964915 686.183394 283.764 708.309873 283.764 
+L 708.309873 247.0416 
+C 695.919045 247.0416 684.023038 242.114113 675.2614 233.352474 
+C 666.499761 224.590835 661.572273 212.694828 661.572273 200.304 
+z
+" clip-path="url(#p7fd24381cf)" style="fill: #557b9a; stroke: #fffefa; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 708.309873 116.844 
+C 686.183394 116.844 664.940525 125.643085 649.294741 141.288868 
+C 633.648958 156.934651 624.849873 178.177521 624.849873 200.304 
+L 661.572273 200.304 
+C 661.572273 187.913172 666.499761 176.017165 675.2614 167.255526 
+C 684.023038 158.493887 695.919045 153.5664 708.309873 153.5664 
+z
+" clip-path="url(#p7fd24381cf)" style="fill: #b95d3f; stroke: #fffefa; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Noto Sans CJK SC', 'DejaVu Sans'; text-anchor: middle; fill: #fffefa" x="743.363073" y="203.218844" transform="rotate(-0 743.363073 203.218844)">A</text>
+   </g>
+   <g id="text_8">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Noto Sans CJK SC', 'DejaVu Sans'; text-anchor: middle; fill: #fffefa" x="673.256673" y="203.218844" transform="rotate(-0 673.256673 203.218844)">B</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 9px; font-family: 'Noto Sans CJK SC', 'DejaVu Sans'; fill: #fffefa" transform="translate(749.108317 151.494291)">A1</text>
+    <text style="font-size: 9px; font-family: 'Noto Sans CJK SC', 'DejaVu Sans'; fill: #fffefa" transform="translate(751.844176 162.151978)">6</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 9px; font-family: 'Noto Sans CJK SC', 'DejaVu Sans'; fill: #243b38" transform="translate(749.108317 243.557897)">A2</text>
+    <text style="font-size: 9px; font-family: 'Noto Sans CJK SC', 'DejaVu Sans'; fill: #243b38" transform="translate(751.844176 254.215584)">2</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 9px; font-family: 'Noto Sans CJK SC', 'DejaVu Sans'; fill: #fffefa" transform="translate(656.82393 243.557897)">B1</text>
+    <text style="font-size: 9px; font-family: 'Noto Sans CJK SC', 'DejaVu Sans'; fill: #fffefa" transform="translate(659.78057 254.215584)">3</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 9px; font-family: 'Noto Sans CJK SC', 'DejaVu Sans'; fill: #fffefa" transform="translate(656.82393 151.494291)">B2</text>
+    <text style="font-size: 9px; font-family: 'Noto Sans CJK SC', 'DejaVu Sans'; fill: #fffefa" transform="translate(659.78057 162.151978)">1</text>
+   </g>
+  </g>
+  <g id="line2d_1">
+   <path d="M 41.472 60.4764 
+L 880.128 60.4764 
+" style="fill: none; stroke: #d6dfd7; stroke-linecap: square"/>
+  </g>
+  <g id="text_13">
+   <text style="font-weight: 700; font-size: 23px; font-family: 'Noto Sans CJK SC', 'DejaVu Sans'; text-anchor: start; fill: #243b38" x="41.472" y="23.8824" transform="rotate(-0 41.472 23.8824)">24  旭日图</text>
+  </g>
+  <g id="text_14">
+   <text style="font-size: 11px; font-family: 'Noto Sans CJK SC', 'DejaVu Sans'; text-anchor: end; fill: #647976" x="880.128" y="22.7268" transform="rotate(-0 880.128 22.7268)">sunburst</text>
+  </g>
+  <g id="text_15">
+   <text style="font-size: 12px; font-family: 'Noto Sans CJK SC', 'DejaVu Sans'; text-anchor: start; fill: #647976" x="41.472" y="48.15" transform="rotate(-0 41.472 48.15)">以径向分层阅读父类与叶类别的份额</text>
+  </g>
+  <g id="text_16">
+   <text style="font-weight: 700; font-size: 13px; font-family: 'Noto Sans CJK SC', 'DejaVu Sans'; text-anchor: start; fill: #367a78" x="82.944" y="80.1216" transform="rotate(-0 82.944 80.1216)">A  正确表达</text>
+  </g>
+  <g id="text_17">
+   <text style="font-weight: 700; font-size: 13px; font-family: 'Noto Sans CJK SC', 'DejaVu Sans'; text-anchor: start; fill: #b95d3f" x="516.096" y="80.1216" transform="rotate(-0 516.096 80.1216)">B  误用示例（勿采用）</text>
+  </g>
+  <g id="text_18">
+   <text style="font-size: 10.5px; font-family: 'Noto Sans CJK SC', 'DejaVu Sans'; text-anchor: start; fill: #367a78" x="82.944" y="344.754" transform="rotate(-0 82.944 344.754)">角度180°、60°、90°、30°</text>
+  </g>
+  <g id="text_19">
+   <text style="font-size: 10.5px; font-family: 'Noto Sans CJK SC', 'DejaVu Sans'; text-anchor: start; fill: #b95d3f" x="516.096" y="344.754" transform="rotate(-0 516.096 344.754)">等角90°掩盖数量比例</text>
+  </g>
+  <g id="text_20">
+   <text style="font-size: 9px; font-family: 'Noto Sans CJK SC', 'DejaVu Sans'; text-anchor: start; fill: #647976" x="41.472" y="367.866" transform="rotate(-0 41.472 367.866)">教学模拟数据 · 两图共用数据或明确标注变换；非真实调查、非软件运行截图。</text>
+  </g>
+  <g id="text_21">
+   <text style="font-size: 9px; font-family: 'Noto Sans CJK SC', 'DejaVu Sans'; text-anchor: end; fill: #647976" x="880.128" y="367.866" transform="rotate(-0 880.128 367.866)">ZHAOWENTING / STAT LAB</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p516bab5601">
+   <rect x="150.002127" y="100.152" width="200.304" height="200.304"/>
+  </clipPath>
+  <clipPath id="p7fd24381cf">
+   <rect x="608.157873" y="100.152" width="200.304" height="200.304"/>
+  </clipPath>
+ </defs>
+</svg>

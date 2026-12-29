@@ -1,0 +1,348 @@
+{
+  "charts": [
+    {
+      "id": 1,
+      "name": "基础柱状图",
+      "key": "barchart",
+      "category": "01-分类比较",
+      "path": "01-分类比较/01-barchart",
+      "calculation": "总计70杯；咖啡比茶多15杯，长度比1.75。",
+      "rows": 3
+    },
+    {
+      "id": 2,
+      "name": "分组柱状图",
+      "key": "barchartmultiset",
+      "category": "01-分类比较",
+      "path": "01-分类比较/02-barchartmultiset",
+      "calculation": "周一18件，周二21件；B组周一9、周二6。",
+      "rows": 6
+    },
+    {
+      "id": 3,
+      "name": "堆叠柱状图",
+      "key": "barchartstacked",
+      "category": "01-分类比较",
+      "path": "01-分类比较/03-barchartstacked",
+      "calculation": "A=10、B=12；误用变成20、24。",
+      "rows": 6
+    },
+    {
+      "id": 4,
+      "name": "饼图",
+      "key": "piechart",
+      "category": "01-分类比较",
+      "path": "01-分类比较/04-piechart",
+      "calculation": "总量20；A20%、B30%、C50%，角度72°、108°、180°。",
+      "rows": 3
+    },
+    {
+      "id": 5,
+      "name": "气泡图／散点图",
+      "key": "bubblechart",
+      "category": "02-多维关系",
+      "path": "02-多维关系/05-bubblechart",
+      "calculation": "值16与4面积比4，半径比2；错误半径比4，面积比16。",
+      "rows": 4
+    },
+    {
+      "id": 6,
+      "name": "矩阵图／热力气泡矩阵",
+      "key": "matrixplot",
+      "category": "02-多维关系",
+      "path": "02-多维关系/06-matrixplot",
+      "calculation": "9格中8格已观测，1格真实0，1格缺失。",
+      "rows": 9
+    },
+    {
+      "id": 7,
+      "name": "六边形分箱图",
+      "key": "hexagonalBinning",
+      "category": "02-多维关系",
+      "path": "02-多维关系/07-hexagonalBinning",
+      "calculation": "60个模拟点，所有非空格的计数和60。",
+      "rows": 60
+    },
+    {
+      "id": 8,
+      "name": "等高线密度图",
+      "key": "contourPlot",
+      "category": "02-多维关系",
+      "path": "02-多维关系/08-contourPlot",
+      "calculation": "50个模拟点；通过有限、非负密度检查。",
+      "rows": 50
+    },
+    {
+      "id": 9,
+      "name": "凸包散点图",
+      "key": "convexHull",
+      "category": "02-多维关系",
+      "path": "02-多维关系/09-convexHull",
+      "calculation": "8个点；凸包顶点数6，面积33坐标单位²。",
+      "rows": 8
+    },
+    {
+      "id": 10,
+      "name": "沃罗诺伊图",
+      "key": "voronoidiagram",
+      "category": "02-多维关系",
+      "path": "02-多维关系/10-voronoidiagram",
+      "calculation": "4个种子，四个裁剪多边形面积之和100。",
+      "rows": 4
+    },
+    {
+      "id": 11,
+      "name": "平行坐标图",
+      "key": "parallelcoordinates",
+      "category": "02-多维关系",
+      "path": "02-多维关系/11-parallelcoordinates",
+      "calculation": "A归一化为0.20、0.75、0.80；B为0.60、0.20、0.40。",
+      "rows": 3
+    },
+    {
+      "id": 12,
+      "name": "雷达图",
+      "key": "radarchart",
+      "category": "02-多维关系",
+      "path": "02-多维关系/12-radarchart",
+      "calculation": "A与B总分均25；交换轴序不改变原指标值。",
+      "rows": 2
+    },
+    {
+      "id": 13,
+      "name": "斜率图",
+      "key": "slopechart",
+      "category": "02-多维关系",
+      "path": "02-多维关系/13-slopechart",
+      "calculation": "A+4、B−2、C=0。",
+      "rows": 3
+    },
+    {
+      "id": 14,
+      "name": "箱线图",
+      "key": "boxplot",
+      "category": "03-统计分布",
+      "path": "03-统计分布/14-boxplot",
+      "calculation": "n=12；Q1=2.75，中位数=4，Q3=5.25，IQR=2.5；上下须1与7，15为离群。",
+      "rows": 12
+    },
+    {
+      "id": 15,
+      "name": "小提琴图",
+      "key": "violinplot",
+      "category": "03-统计分布",
+      "path": "03-统计分布/15-violinplot",
+      "calculation": "样本16个，中位数4.8；两簇分布于2–3.4及6.2–7.6。",
+      "rows": 16
+    },
+    {
+      "id": 16,
+      "name": "蜂群图",
+      "key": "beeswarm",
+      "category": "03-统计分布",
+      "path": "03-统计分布/16-beeswarm",
+      "calculation": "13条记录、6个取值，值4重复4次。",
+      "rows": 13
+    },
+    {
+      "id": 17,
+      "name": "折线图",
+      "key": "linechart",
+      "category": "04-时间进程",
+      "path": "04-时间进程/17-linechart",
+      "calculation": "天数1/2/5/8；变化斜率5、−2/3、1件/天。",
+      "rows": 4
+    },
+    {
+      "id": 18,
+      "name": "河流图",
+      "key": "streamgraph",
+      "category": "04-时间进程",
+      "path": "04-时间进程/18-streamgraph",
+      "calculation": "阶段总量9、10、10、10、10；每条带宽为对应值。",
+      "rows": 15
+    },
+    {
+      "id": 19,
+      "name": "凹凸排名图",
+      "key": "bumpchart",
+      "category": "04-时间进程",
+      "path": "04-时间进程/19-bumpchart",
+      "calculation": "A/B/C各阶段名次为[[1, 3, 1, 2], [2, 1, 2, 1], [3, 2, 3, 3]]。",
+      "rows": 12
+    },
+    {
+      "id": 20,
+      "name": "地平线图",
+      "key": "horizongraph",
+      "category": "04-时间进程",
+      "path": "04-时间进程/20-horizongraph",
+      "calculation": "+2.7拆成1+1+0.7；−2.4拆成1+1+0.4且负色；带厚重建幅值。",
+      "rows": 8
+    },
+    {
+      "id": 21,
+      "name": "甘特图",
+      "key": "ganttChart",
+      "category": "04-时间进程",
+      "path": "04-时间进程/21-ganttChart",
+      "calculation": "4项任务持续3、4、3、2天；调研与数据重叠第3–4天。",
+      "rows": 4
+    },
+    {
+      "id": 22,
+      "name": "矩形树图",
+      "key": "treemap",
+      "category": "05-层级结构",
+      "path": "05-层级结构/22-treemap",
+      "calculation": "叶面积48、16、24、8；总96；父面积64、32。",
+      "rows": 4
+    },
+    {
+      "id": 23,
+      "name": "沃罗诺伊树图",
+      "key": "voronoitreemap",
+      "category": "05-层级结构",
+      "path": "05-层级结构/23-voronoitreemap",
+      "calculation": "总面积96；权重6、2、3、1，目标子面积48、16、24、8，数值检验通过。",
+      "rows": 4
+    },
+    {
+      "id": 24,
+      "name": "旭日图",
+      "key": "sunburst",
+      "category": "05-层级结构",
+      "path": "05-层级结构/24-sunburst",
+      "calculation": "A父240°，B父120°；叶180°、60°、90°、30°。",
+      "rows": 4
+    },
+    {
+      "id": 25,
+      "name": "圆堆积图",
+      "key": "circlepacking",
+      "category": "05-层级结构",
+      "path": "05-层级结构/25-circlepacking",
+      "calculation": "正确叶面积6:2:3:1；错误叶面积36:4:9:1。父圆含空隙，不算父权重面积。",
+      "rows": 4
+    },
+    {
+      "id": 26,
+      "name": "线性树状图",
+      "key": "dendrogram",
+      "category": "05-层级结构",
+      "path": "05-层级结构/26-dendrogram",
+      "calculation": "A1/A2共同父A；B1/B2共同父B；未提供枝长/时间字段。",
+      "rows": 4
+    },
+    {
+      "id": 27,
+      "name": "放射状树状图",
+      "key": "circularDendrogram",
+      "category": "05-层级结构",
+      "path": "05-层级结构/27-circularDendrogram",
+      "calculation": "4叶、2父、1根；不同角度只用于布局。",
+      "rows": 4
+    },
+    {
+      "id": 28,
+      "name": "桑基图",
+      "key": "sankeydiagram",
+      "category": "06-网络流向",
+      "path": "06-网络流向/28-sankeydiagram",
+      "calculation": "A出8、B出4；X入9、Y入3；总流12。",
+      "rows": 4
+    },
+    {
+      "id": 29,
+      "name": "冲积图",
+      "key": "alluvialdiagram",
+      "category": "06-网络流向",
+      "path": "06-网络流向/29-alluvialdiagram",
+      "calculation": "第一阶段6/4，第二阶段7/3，第三阶段5/5；每阶段总10。",
+      "rows": 4
+    },
+    {
+      "id": 30,
+      "name": "弦图",
+      "key": "chorddiagram",
+      "category": "06-网络流向",
+      "path": "06-网络流向/30-chorddiagram",
+      "calculation": "AB=3、AC=2、BC=1；边和6，端点权重和12；节点角135°、108°、81°。",
+      "rows": 3
+    },
+    {
+      "id": 31,
+      "name": "弧长图",
+      "key": "arcdiagram",
+      "category": "06-网络流向",
+      "path": "06-网络流向/31-arcdiagram",
+      "calculation": "A-D弧跨度3而权重1；A-B跨度1而权重4。",
+      "rows": 4
+    }
+  ],
+  "assertions": [
+    "barchart CSV字段宽度与行数",
+    "bar咖啡与茶长度比1.75",
+    "barchartmultiset CSV字段宽度与行数",
+    "分组两日总量",
+    "barchartstacked CSV字段宽度与行数",
+    "堆叠守恒",
+    "piechart CSV字段宽度与行数",
+    "饼图总角度",
+    "bubblechart CSV字段宽度与行数",
+    "气泡面积4:16比率",
+    "matrixplot CSV字段宽度与行数",
+    "矩阵观测与缺失区分",
+    "hexagonalBinning CSV字段宽度与行数",
+    "六边形分箱计数守恒",
+    "contourPlot CSV字段宽度与行数",
+    "KDE密度正且有限",
+    "convexHull CSV字段宽度与行数",
+    "凸包面积",
+    "voronoidiagram CSV字段宽度与行数",
+    "Voronoi剖分覆盖100",
+    "parallelcoordinates CSV字段宽度与行数",
+    "平行坐标统一端点",
+    "radarchart CSV字段宽度与行数",
+    "雷达总分不随维序变化",
+    "slopechart CSV字段宽度与行数",
+    "斜率差值",
+    "boxplot CSV字段宽度与行数",
+    "箱线IQR须与离群",
+    "violinplot CSV字段宽度与行数",
+    "小提琴样本数",
+    "beeswarm CSV字段宽度与行数",
+    "蜂群重复样本保留",
+    "linechart CSV字段宽度与行数",
+    "真实日间隔",
+    "streamgraph CSV字段宽度与行数",
+    "河流图每期总量",
+    "bumpchart CSV字段宽度与行数",
+    "每阶段名次1至3",
+    "horizongraph CSV字段宽度与行数",
+    "地平线分带重建幅值",
+    "ganttChart CSV字段宽度与行数",
+    "甘特持续区间",
+    "treemap CSV字段宽度与行数",
+    "矩形树图面积比例",
+    "voronoitreemap CSV字段宽度与行数",
+    "加权二分Power区域按叶值校准",
+    "sunburst CSV字段宽度与行数",
+    "旭日角度归一",
+    "circlepacking CSV字段宽度与行数",
+    "叶圆面积严格比例",
+    "dendrogram CSV字段宽度与行数",
+    "线性树6边7节点",
+    "circularDendrogram CSV字段宽度与行数",
+    "放射树叶与层级",
+    "sankeydiagram CSV字段宽度与行数",
+    "桑基节点守恒",
+    "alluvialdiagram CSV字段宽度与行数",
+    "冲积三阶段样本守恒",
+    "chorddiagram CSV字段宽度与行数",
+    "弦图无向端点计数2倍边权",
+    "arcdiagram CSV字段宽度与行数",
+    "弧跨度非权重"
+  ],
+  "note": "教学模拟；未实施人工读图实验。"
+}
