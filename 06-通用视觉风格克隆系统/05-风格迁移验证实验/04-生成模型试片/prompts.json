@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-29",
+  "tool": "ImageGen",
+  "model_version": "not exposed",
+  "seed": "not exposed",
+  "reference_image": "none; text prompts only",
+  "transparent_background": false,
+  "retries": 0,
+  "shared_fixed_prompt": "Create an original flat editorial specimen illustration plate, landscape 3:2 canvas. Three equal-width softly rounded pale sage cards within a warm ivory background (#FAF8F1), generous even outer margins and gaps, all cards same size. Each card contains exactly one isolated, recognizably simplified object, centered and of comparable perceived size. Flat solid matte shapes, crisp hard edges, modest rounded geometry and restrained fine uniform dark teal details; color role: dark muted teal (#54877B) for cards one and three, restrained ochre (#BD8250) for card two, optional ivory negative-space details; no other large accent colors. Uniform finish, no directional light, no gradients, grain, shadows, depth, perspective, photographs or realistic rendering. Rigid grid contrasted with rounded silhouettes. No headings, letters, captions, numbers, watermarks, extra props, frame motifs or decoration. Use ONLY the three subjects provided by the theme. Theme identities should be communicated by shape, not by adding old objects or changing the palette.",
+  "entries": [
+    {
+      "id": "T01",
+      "file": "T01-文具-横幅.png",
+      "theme": "Three stationery forms: a wooden pencil, fountain pen, and straight ruler, in that order.",
+      "condition": "landscape, theme variable only",
+      "prompt": "Create an original flat editorial specimen illustration plate, landscape 3:2 canvas. Three equal-width softly rounded pale sage cards within a warm ivory background (#FAF8F1), generous even outer margins and gaps, all cards same size. Each card contains exactly one isolated, recognizably simplified object, centered and of comparable perceived size. Flat solid matte shapes, crisp hard edges, modest rounded geometry and restrained fine uniform dark teal details; color role: dark muted teal (#54877B) for cards one and three, restrained ochre (#BD8250) for card two, optional ivory negative-space details; no other large accent colors. Uniform finish, no directional light, no gradients, grain, shadows, depth, perspective, photographs or realistic rendering. Rigid grid contrasted with rounded silhouettes. No headings, letters, captions, numbers, watermarks, extra props, frame motifs or decoration. Use ONLY the three subjects provided by the theme. Theme identities should be communicated by shape, not by adding old objects or changing the palette.\nTHEME: Three stationery forms: a wooden pencil, fountain pen, and straight ruler, in that order."
+    },
+    {
+      "id": "T02",
+      "file": "T02-昆虫-横幅.png",
+      "theme": "Three insect forms: a butterfly, a beetle, and a dragonfly, in that order. Use distinct wing and body shapes.",
+      "condition": "landscape, theme variable only",
+      "prompt": "Create an original flat editorial specimen illustration plate, landscape 3:2 canvas. Three equal-width softly rounded pale sage cards within a warm ivory background (#FAF8F1), generous even outer margins and gaps, all cards same size. Each card contains exactly one isolated, recognizably simplified object, centered and of comparable perceived size. Flat solid matte shapes, crisp hard edges, modest rounded geometry and restrained fine uniform dark teal details; color role: dark muted teal (#54877B) for cards one and three, restrained ochre (#BD8250) for card two, optional ivory negative-space details; no other large accent colors. Uniform finish, no directional light, no gradients, grain, shadows, depth, perspective, photographs or realistic rendering. Rigid grid contrasted with rounded silhouettes. No headings, letters, captions, numbers, watermarks, extra props, frame motifs or decoration. Use ONLY the three subjects provided by the theme. Theme identities should be communicated by shape, not by adding old objects or changing the palette.\nTHEME: Three insect forms: a butterfly, a beetle, and a dragonfly, in that order. Use distinct wing and body shapes."
+    },
+    {
+      "id": "T03",
+      "file": "T03-建筑-横幅.png",
+      "theme": "Three building forms: a stepped lighthouse, a rounded water tower, and an A-frame cabin, in that order. Use distinctive building silhouettes.",
+      "condition": "landscape, theme variable only",
+      "prompt": "Create an original flat editorial specimen illustration plate, landscape 3:2 canvas. Three equal-width softly rounded pale sage cards within a warm ivory background (#FAF8F1), generous even outer margins and gaps, all cards same size. Each card contains exactly one isolated, recognizably simplified object, centered and of comparable perceived size. Flat solid matte shapes, crisp hard edges, modest rounded geometry and restrained fine uniform dark teal details; color role: dark muted teal (#54877B) for cards one and three, restrained ochre (#BD8250) for card two, optional ivory negative-space details; no other large accent colors. Uniform finish, no directional light, no gradients, grain, shadows, depth, perspective, photographs or realistic rendering. Rigid grid contrasted with rounded silhouettes. No headings, letters, captions, numbers, watermarks, extra props, frame motifs or decoration. Use ONLY the three subjects provided by the theme. Theme identities should be communicated by shape, not by adding old objects or changing the palette.\nTHEME: Three building forms: a stepped lighthouse, a rounded water tower, and an A-frame cabin, in that order. Use distinctive building silhouettes."
+    },
+    {
+      "id": "T04",
+      "file": "T04-昆虫-竖幅.png",
+      "theme": "Three insect forms: a butterfly, a beetle, and a dragonfly, in that order. Use distinct wing and body shapes. The order is top to bottom.",
+      "condition": "portrait adaptation, canvas and reflow together",
+      "prompt": "Create an original flat editorial specimen illustration plate, portrait 2:3 canvas. Three equally sized softly rounded pale sage cards stacked vertically in three rows within a warm ivory background (#FAF8F1), generous even outer margins and gaps, all cards same size. Each card contains exactly one isolated, recognizably simplified object, centered and of comparable perceived size. Flat solid matte shapes, crisp hard edges, modest rounded geometry and restrained fine uniform dark teal details; color role: dark muted teal (#54877B) for cards one and three, restrained ochre (#BD8250) for card two, optional ivory negative-space details; no other large accent colors. Uniform finish, no directional light, no gradients, grain, shadows, depth, perspective, photographs or realistic rendering. Rigid grid contrasted with rounded silhouettes. No headings, letters, captions, numbers, watermarks, extra props, frame motifs or decoration. Use ONLY the three subjects provided by the theme. Theme identities should be communicated by shape, not by adding old objects or changing the palette.\nTHEME: Three insect forms: a butterfly, a beetle, and a dragonfly, in that order. Use distinct wing and body shapes. The order is top to bottom."
+    }
+  ]
+}

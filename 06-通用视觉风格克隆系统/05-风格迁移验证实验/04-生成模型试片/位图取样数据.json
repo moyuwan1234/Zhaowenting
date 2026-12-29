@@ -1,0 +1,166 @@
+{
+  "method": "11×11 RGB per-channel median for local samples; Euclidean color distance >20 against (12,12), consecutive runs longer than 20 pixels; not semantic segmentation; actual image bytes hashed",
+  "status": "objective local samples only",
+  "images": [
+    {
+      "id": "T01",
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "6231b78438122171b18236e051067d3ed5d7c029c5b582de2146fbd48dbc88b5",
+      "git_blob_sha1": "908ba854971e1285b4714912d7e4caeb6655f1e4",
+      "ground_sample_xy": [
+        12,
+        12
+      ],
+      "ground_sample": "#FBF8F1",
+      "panel_sample_xy": [
+        100,
+        220
+      ],
+      "panel_sample": "#D5E1CC",
+      "contrast_runs_vertical_x100": [
+        [
+          96,
+          926
+        ]
+      ],
+      "contrast_runs_horizontal_y250": [
+        [
+          43,
+          512
+        ],
+        [
+          540,
+          996
+        ],
+        [
+          1025,
+          1490
+        ]
+      ]
+    },
+    {
+      "id": "T02",
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "f60fba1afecd3299d8aa288cc787de6fe52389a3434469f72d582e92a5394fb0",
+      "git_blob_sha1": "faeefe4fd297240849fb597ca7c0be1e47918be4",
+      "ground_sample_xy": [
+        12,
+        12
+      ],
+      "ground_sample": "#FAF7F0",
+      "panel_sample_xy": [
+        100,
+        220
+      ],
+      "panel_sample": "#DBE5CA",
+      "contrast_runs_vertical_x100": [
+        [
+          177,
+          847
+        ]
+      ],
+      "contrast_runs_horizontal_y250": [
+        [
+          24,
+          504
+        ],
+        [
+          529,
+          1007
+        ],
+        [
+          1032,
+          1512
+        ]
+      ]
+    },
+    {
+      "id": "T03",
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "831d08501cc5d8e6e2b604e7c853289e72580d8562c4a92b50cd42f024bcc341",
+      "git_blob_sha1": "35a2d6d5cf2404b2367bb3ab0e1daf2b284148b4",
+      "ground_sample_xy": [
+        12,
+        12
+      ],
+      "ground_sample": "#FAF7EF",
+      "panel_sample_xy": [
+        100,
+        220
+      ],
+      "panel_sample": "#DCE4CD",
+      "contrast_runs_vertical_x100": [
+        [
+          135,
+          889
+        ]
+      ],
+      "contrast_runs_horizontal_y250": [
+        [
+          36,
+          512
+        ],
+        [
+          530,
+          1006
+        ],
+        [
+          1024,
+          1500
+        ]
+      ]
+    },
+    {
+      "id": "T04",
+      "size": [
+        1024,
+        1536
+      ],
+      "sha256": "57008facbf1128e682829d93f9ddbdea345755fe62e800782835a2799c5cb9ad",
+      "git_blob_sha1": "1393608bff11d35423d35318335a4851b11e703b",
+      "ground_sample_xy": [
+        12,
+        12
+      ],
+      "ground_sample": "#FAF7F0",
+      "panel_sample_xy": [
+        100,
+        220
+      ],
+      "panel_sample": "#DAE4D0",
+      "contrast_runs_vertical_x100": [
+        [
+          49,
+          505
+        ],
+        [
+          539,
+          996
+        ],
+        [
+          1029,
+          1487
+        ]
+      ],
+      "contrast_runs_horizontal_y250": [
+        [
+          48,
+          564
+        ],
+        [
+          567,
+          975
+        ]
+      ]
+    }
+  ]
+}

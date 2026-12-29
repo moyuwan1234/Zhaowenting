@@ -1,0 +1,332 @@
+{
+  "validation": "deterministic structural checks, not human or model scores",
+  "style_contract_sha256": "1a8da9523cb3b3694d41525dd436e5df9dc33422e61f991b5a714e32cda4a41a",
+  "source_chart_sha256": "7e3f68ef794640d36f9fb04242a5940f648a76cde0a00b7ff5e8bb8555105d3b",
+  "passed": 64,
+  "checks": [
+    {
+      "check": "four top-level sections",
+      "pass": true
+    },
+    {
+      "check": "bilingual key/type paths",
+      "pass": true
+    },
+    {
+      "check": "all 16 canonical style fields",
+      "pass": true
+    },
+    {
+      "check": "both style projections match canonical source",
+      "pass": true
+    },
+    {
+      "check": "all placeholders and language-independent metadata align",
+      "pass": true
+    },
+    {
+      "check": "D01-landscape.svg: three equal cards",
+      "pass": true
+    },
+    {
+      "check": "D01-landscape.svg: target slots exactly match",
+      "pass": true
+    },
+    {
+      "check": "D01-landscape.svg: accent role fixed",
+      "pass": true
+    },
+    {
+      "check": "D01-landscape.svg: equal icon slots",
+      "pass": true
+    },
+    {
+      "check": "D01-landscape.svg: exact source palette subset",
+      "pass": true
+    },
+    {
+      "check": "D01-landscape.svg: viewbox",
+      "pass": true
+    },
+    {
+      "check": "D01-landscape.svg: cards in bounds",
+      "pass": true
+    },
+    {
+      "check": "D01-portrait.svg: three equal cards",
+      "pass": true
+    },
+    {
+      "check": "D01-portrait.svg: target slots exactly match",
+      "pass": true
+    },
+    {
+      "check": "D01-portrait.svg: accent role fixed",
+      "pass": true
+    },
+    {
+      "check": "D01-portrait.svg: equal icon slots",
+      "pass": true
+    },
+    {
+      "check": "D01-portrait.svg: exact source palette subset",
+      "pass": true
+    },
+    {
+      "check": "D01-portrait.svg: viewbox",
+      "pass": true
+    },
+    {
+      "check": "D01-portrait.svg: cards in bounds",
+      "pass": true
+    },
+    {
+      "check": "D02-landscape.svg: three equal cards",
+      "pass": true
+    },
+    {
+      "check": "D02-landscape.svg: target slots exactly match",
+      "pass": true
+    },
+    {
+      "check": "D02-landscape.svg: accent role fixed",
+      "pass": true
+    },
+    {
+      "check": "D02-landscape.svg: equal icon slots",
+      "pass": true
+    },
+    {
+      "check": "D02-landscape.svg: exact source palette subset",
+      "pass": true
+    },
+    {
+      "check": "D02-landscape.svg: viewbox",
+      "pass": true
+    },
+    {
+      "check": "D02-landscape.svg: cards in bounds",
+      "pass": true
+    },
+    {
+      "check": "D02-landscape.svg: no old subject identifiers",
+      "pass": true
+    },
+    {
+      "check": "D02-portrait.svg: three equal cards",
+      "pass": true
+    },
+    {
+      "check": "D02-portrait.svg: target slots exactly match",
+      "pass": true
+    },
+    {
+      "check": "D02-portrait.svg: accent role fixed",
+      "pass": true
+    },
+    {
+      "check": "D02-portrait.svg: equal icon slots",
+      "pass": true
+    },
+    {
+      "check": "D02-portrait.svg: exact source palette subset",
+      "pass": true
+    },
+    {
+      "check": "D02-portrait.svg: viewbox",
+      "pass": true
+    },
+    {
+      "check": "D02-portrait.svg: cards in bounds",
+      "pass": true
+    },
+    {
+      "check": "D02-portrait.svg: no old subject identifiers",
+      "pass": true
+    },
+    {
+      "check": "D03-landscape.svg: three equal cards",
+      "pass": true
+    },
+    {
+      "check": "D03-landscape.svg: target slots exactly match",
+      "pass": true
+    },
+    {
+      "check": "D03-landscape.svg: accent role fixed",
+      "pass": true
+    },
+    {
+      "check": "D03-landscape.svg: equal icon slots",
+      "pass": true
+    },
+    {
+      "check": "D03-landscape.svg: exact source palette subset",
+      "pass": true
+    },
+    {
+      "check": "D03-landscape.svg: viewbox",
+      "pass": true
+    },
+    {
+      "check": "D03-landscape.svg: cards in bounds",
+      "pass": true
+    },
+    {
+      "check": "D03-landscape.svg: no old subject identifiers",
+      "pass": true
+    },
+    {
+      "check": "D03-portrait.svg: three equal cards",
+      "pass": true
+    },
+    {
+      "check": "D03-portrait.svg: target slots exactly match",
+      "pass": true
+    },
+    {
+      "check": "D03-portrait.svg: accent role fixed",
+      "pass": true
+    },
+    {
+      "check": "D03-portrait.svg: equal icon slots",
+      "pass": true
+    },
+    {
+      "check": "D03-portrait.svg: exact source palette subset",
+      "pass": true
+    },
+    {
+      "check": "D03-portrait.svg: viewbox",
+      "pass": true
+    },
+    {
+      "check": "D03-portrait.svg: cards in bounds",
+      "pass": true
+    },
+    {
+      "check": "D03-portrait.svg: no old subject identifiers",
+      "pass": true
+    },
+    {
+      "check": "DATA-neutral.svg: source order and category",
+      "pass": true
+    },
+    {
+      "check": "DATA-neutral.svg: recover exact values from bar lengths",
+      "pass": true
+    },
+    {
+      "check": "DATA-neutral.svg: common zero",
+      "pass": true
+    },
+    {
+      "check": "DATA-neutral.svg: ticks unchanged",
+      "pass": true
+    },
+    {
+      "check": "DATA-neutral.svg: visible labels equal source",
+      "pass": true
+    },
+    {
+      "check": "DATA-neutral.svg: unit visible",
+      "pass": true
+    },
+    {
+      "check": "DATA-styled.svg: source order and category",
+      "pass": true
+    },
+    {
+      "check": "DATA-styled.svg: recover exact values from bar lengths",
+      "pass": true
+    },
+    {
+      "check": "DATA-styled.svg: common zero",
+      "pass": true
+    },
+    {
+      "check": "DATA-styled.svg: ticks unchanged",
+      "pass": true
+    },
+    {
+      "check": "DATA-styled.svg: visible labels equal source",
+      "pass": true
+    },
+    {
+      "check": "DATA-styled.svg: unit visible",
+      "pass": true
+    },
+    {
+      "check": "DATA paired full SVG signature identical except fill/stroke",
+      "pass": true
+    }
+  ],
+  "outputs": [
+    {
+      "file": "D01-landscape.svg",
+      "format": "landscape",
+      "style_contract_sha256": "1a8da9523cb3b3694d41525dd436e5df9dc33422e61f991b5a714e32cda4a41a",
+      "theme_ids": [
+        "pencil",
+        "pen",
+        "ruler"
+      ],
+      "cards": 3
+    },
+    {
+      "file": "D01-portrait.svg",
+      "format": "portrait",
+      "style_contract_sha256": "1a8da9523cb3b3694d41525dd436e5df9dc33422e61f991b5a714e32cda4a41a",
+      "theme_ids": [
+        "pencil",
+        "pen",
+        "ruler"
+      ],
+      "cards": 3
+    },
+    {
+      "file": "D02-landscape.svg",
+      "format": "landscape",
+      "style_contract_sha256": "1a8da9523cb3b3694d41525dd436e5df9dc33422e61f991b5a714e32cda4a41a",
+      "theme_ids": [
+        "butterfly",
+        "beetle",
+        "dragonfly"
+      ],
+      "cards": 3
+    },
+    {
+      "file": "D02-portrait.svg",
+      "format": "portrait",
+      "style_contract_sha256": "1a8da9523cb3b3694d41525dd436e5df9dc33422e61f991b5a714e32cda4a41a",
+      "theme_ids": [
+        "butterfly",
+        "beetle",
+        "dragonfly"
+      ],
+      "cards": 3
+    },
+    {
+      "file": "D03-landscape.svg",
+      "format": "landscape",
+      "style_contract_sha256": "1a8da9523cb3b3694d41525dd436e5df9dc33422e61f991b5a714e32cda4a41a",
+      "theme_ids": [
+        "lighthouse",
+        "water_tower",
+        "cabin"
+      ],
+      "cards": 3
+    },
+    {
+      "file": "D03-portrait.svg",
+      "format": "portrait",
+      "style_contract_sha256": "1a8da9523cb3b3694d41525dd436e5df9dc33422e61f991b5a714e32cda4a41a",
+      "theme_ids": [
+        "lighthouse",
+        "water_tower",
+        "cabin"
+      ],
+      "cards": 3
+    }
+  ]
+}

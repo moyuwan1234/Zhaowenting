@@ -1,0 +1,279 @@
+{
+  "id": "STYLE-001",
+  "version": "2.0-experiment",
+  "source": "../03-风格库/STYLE-001-轻量编辑图鉴/stationery.svg",
+  "attribution": "赵文庭 3230608318；原仓库自建文具SVG为独立观察对象",
+  "fields": [
+    {
+      "id": "01",
+      "key": "medium",
+      "name": "风格本体与立场",
+      "zh": "平面编辑图鉴；二维几何剪影与负空间。",
+      "en": "Flat editorial specimen plates; 2D geometric silhouettes and negative space.",
+      "status": "visible",
+      "evidence": "stationery.svg 使用纯色矢量路径、矩形；无摄影层。"
+    },
+    {
+      "id": "02",
+      "key": "palette",
+      "name": "色彩语法",
+      "zh": "米白底#FAF8F1、浅灰绿卡片#E6EBE3、青绿#54877B为主、赭橙#BD8250强调，深墨#243B38文字；色彩职能固定，固有色进入有限色域。",
+      "en": "Warm ivory #FAF8F1 ground, pale sage #E6EBE3 cards, muted teal #54877B primary, ochre #BD8250 accent, dark ink #243B38 text; preserve color roles and map intrinsic colors to the limited gamut.",
+      "status": "measured",
+      "evidence": "由现有SVG fill 属性读取，不是对位图做色彩取样。"
+    },
+    {
+      "id": "03",
+      "key": "lighting",
+      "name": "光线逻辑",
+      "zh": "无明确光源、无阴影；平面色块表现结构。",
+      "en": "No directional light or cast shadows; flat color blocks articulate structure.",
+      "status": "visible",
+      "evidence": "源图没有阴影滤镜或渐变；不宣称物理光比。"
+    },
+    {
+      "id": "04",
+      "key": "composition",
+      "name": "构图规则",
+      "zh": "等宽模块、间距一致、横向三列；跨画幅改为纵向三行，保持有序间距及局部焦点；统计版式服从数据。",
+      "en": "Equal-width modules, even gaps, three columns in landscape; adapt to three stacked rows in portrait with consistent spacing and focal hierarchy; statistical layouts follow data.",
+      "status": "adaptation",
+      "evidence": "原图横向三列；纵向三行是本轮设计假设，不是原图测量。"
+    },
+    {
+      "id": "05",
+      "key": "scale",
+      "name": "尺度关系",
+      "zh": "同级物象使用相同视觉占位框；若无数据，不将大小映射为量值；统计几何由源数据确定。",
+      "en": "Peer objects occupy equal-sized visual boxes; do not map size to quantity without data; statistical geometry follows source data.",
+      "status": "inferred",
+      "evidence": "原图卡片等宽；物象实际外接范围不完全相同，等框是新约束。"
+    },
+    {
+      "id": "06",
+      "key": "shape",
+      "name": "造型与线质",
+      "zh": "大形概括、几何轮廓、圆角及有限内部刻线；细节线采用统一3单位的新设计规范，不强行复刻旧线宽。",
+      "en": "Broad simplified shapes, geometric silhouettes, rounded corners and sparse internal marks; use a new 3-unit detail-stroke rule instead of copying old inconsistent stroke widths.",
+      "status": "adaptation",
+      "evidence": "源图直尺刻度线及苹果茎线宽不同，不能说原图统一线宽。"
+    },
+    {
+      "id": "07",
+      "key": "edges",
+      "name": "三级边缘",
+      "zh": "全部图元主要硬边；独立物象与背景分离，无虚焦或远景丢失边。",
+      "en": "Predominantly crisp hard edges; isolate each object from its ground, with no blur or lost atmospheric edges.",
+      "status": "visible",
+      "evidence": "原图形状为清晰SVG边缘，无模糊滤镜。"
+    },
+    {
+      "id": "08",
+      "key": "finish",
+      "name": "完成度分配",
+      "zh": "同级图元完成度近似，结构识别优先；使用单一强调色而不是额外细节堆叠。",
+      "en": "Comparable finish across peer objects; structural recognition first, with a single accent-color role rather than extra ornament.",
+      "status": "inferred",
+      "evidence": "源图三个对象都用简化几何，复杂度存在自然差异。"
+    },
+    {
+      "id": "09",
+      "key": "texture",
+      "name": "材质与肌理",
+      "zh": "纯色哑光，无颗粒、无纸纹和反光渐变。",
+      "en": "Matte solid fills: no grain, paper texture or reflective gradients.",
+      "status": "visible",
+      "evidence": "现有SVG的平涂色块没有纹理贴图。"
+    },
+    {
+      "id": "10",
+      "key": "subject_rules",
+      "name": "主体与场景规则",
+      "zh": "一模块一目标，保持目标类别必要轮廓与结构，背景不加入非必要道具；禁止旧主体和旧文字。",
+      "en": "One target per module; retain category-defining contours and structures, avoid unnecessary background props; prohibit prior subjects and text.",
+      "status": "inferred",
+      "evidence": "三列每列一个物象；排除旧内容是流程约束。"
+    },
+    {
+      "id": "11",
+      "key": "density",
+      "name": "信息密度",
+      "zh": "模块内有足够留白，图元间距有序；横竖换幅时先重排模块，不随意添加物象。",
+      "en": "Adequate whitespace inside each module and ordered gaps; reflow modules across aspect ratios without adding extraneous subjects.",
+      "status": "adaptation",
+      "evidence": "原图为三模块；跨画幅重排是新方案。"
+    },
+    {
+      "id": "12",
+      "key": "anchor",
+      "name": "视觉锚点",
+      "zh": "三项并列情境只设一个赭橙强调项；若颜色承担数据职能，以08的图例定义为准。",
+      "en": "For three peer items, use one ochre accent item; if colors encode data, follow module 08 and its legend instead.",
+      "status": "measured",
+      "evidence": "现有中间物象为赭橙，首末为青绿；视觉首看点待人评。"
+    },
+    {
+      "id": "13",
+      "key": "tension",
+      "name": "视觉张力",
+      "zh": "整齐模块与圆润/折线物象的软硬对比；主色和少量暖色的冷暖对比。",
+      "en": "Ordered modules versus rounded or angular silhouettes; cool primary color versus a small warm accent.",
+      "status": "inferred",
+      "evidence": "依据规则网格与物象边缘描述，不是情绪评价。"
+    },
+    {
+      "id": "14",
+      "key": "typography",
+      "name": "版式与字体",
+      "zh": "清晰无衬线标题与标签分级，生成图只生产插图；字与数据用独立SVG文字层排版。",
+      "en": "Clear sans-serif title/label hierarchy; generated images supply illustrations only, with text and data composed in a separate SVG layer.",
+      "status": "adaptation",
+      "evidence": "原文具图含可编辑 text；本轮图像生成无文字。"
+    },
+    {
+      "id": "15",
+      "key": "geometry_lock",
+      "name": "几何约束",
+      "zh": "数据值、单位、类别、比例尺、零点、图例和网络边不可改；主题图示只算示意。",
+      "en": "Lock values, units, categories, scales, zero baseline, legend and network edges; subject illustrations remain illustrative only.",
+      "status": "policy",
+      "evidence": "08编码优先；不从图像推断数据。"
+    },
+    {
+      "id": "16",
+      "key": "negative",
+      "name": "负向防跑偏",
+      "zh": "排除旧主题、版权标识、无关装饰、写实光影、3D塑料质感、渐变、噪点、伪文字；保持主题识别不靠颜色。",
+      "en": "Exclude old subjects, protected marks, irrelevant ornament, realistic lighting, glossy 3D, gradients, noise and pseudo-text; recognition must not rely on color.",
+      "status": "policy",
+      "evidence": "从既有风格与项目风险推导；并非统计过的模型错误。"
+    }
+  ],
+  "render": {
+    "ground": "#FAF8F1",
+    "panel": "#E6EBE3",
+    "primary": "#54877B",
+    "accent": "#BD8250",
+    "ink": "#243B38",
+    "detail": "#FAF8F1",
+    "margin": 44,
+    "gap": 22,
+    "panel_radius": 19,
+    "detail_stroke": 3,
+    "landscape": [
+      900,
+      600
+    ],
+    "portrait": [
+      600,
+      900
+    ],
+    "peer_icon_box": 142
+  },
+  "locked_data": [
+    "values",
+    "labels",
+    "units",
+    "scale",
+    "baseline",
+    "legend",
+    "edges"
+  ],
+  "themes": [
+    {
+      "id": "D01",
+      "theme": "文具",
+      "theme_en": "Stationery",
+      "category": "物件",
+      "category_en": "Objects",
+      "items": [
+        [
+          "pencil",
+          "铅笔",
+          "Pencil"
+        ],
+        [
+          "pen",
+          "钢笔",
+          "Fountain pen"
+        ],
+        [
+          "ruler",
+          "直尺",
+          "Ruler"
+        ]
+      ]
+    },
+    {
+      "id": "D02",
+      "theme": "昆虫",
+      "theme_en": "Insects",
+      "category": "生物",
+      "category_en": "Organisms",
+      "items": [
+        [
+          "butterfly",
+          "蝴蝶",
+          "Butterfly"
+        ],
+        [
+          "beetle",
+          "甲虫",
+          "Beetle"
+        ],
+        [
+          "dragonfly",
+          "蜻蜓",
+          "Dragonfly"
+        ]
+      ]
+    },
+    {
+      "id": "D03",
+      "theme": "建筑",
+      "theme_en": "Architecture",
+      "category": "空间",
+      "category_en": "Built forms",
+      "items": [
+        [
+          "lighthouse",
+          "灯塔",
+          "Lighthouse"
+        ],
+        [
+          "water_tower",
+          "水塔",
+          "Water tower"
+        ],
+        [
+          "cabin",
+          "三角木屋",
+          "A-frame cabin"
+        ]
+      ]
+    }
+  ],
+  "forbidden_source_subjects": [
+    "pencil",
+    "pen",
+    "ruler"
+  ],
+  "theme_exceptions": "D01 control uses stationery; D02/D03 must not include pencil, pen or ruler",
+  "chart_data": {
+    "title": "三类教学样本",
+    "unit": "份",
+    "labels": [
+      "甲类",
+      "乙类",
+      "丙类"
+    ],
+    "values": [
+      8,
+      5,
+      3
+    ],
+    "axis_max": 10,
+    "baseline": 0,
+    "status": "constructed teaching example, not real-world data"
+  }
+}

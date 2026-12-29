@@ -1,0 +1,49 @@
+{
+  "metadata": {
+    "style_id": "STYLE-001",
+    "version": "2.0-experiment",
+    "mode": "Style extraction / transfer",
+    "lock_tier": "Balanced; release composition across media; data always locked",
+    "content_removal": [
+      "Pencil",
+      "Fountain pen",
+      "Ruler",
+      "Prior heading",
+      "Prior object contours"
+    ]
+  },
+  "fixed_style": {
+    "medium": "Flat editorial specimen plates; 2D geometric silhouettes and negative space.",
+    "palette": "Warm ivory #FAF8F1 ground, pale sage #E6EBE3 cards, muted teal #54877B primary, ochre #BD8250 accent, dark ink #243B38 text; preserve color roles and map intrinsic colors to the limited gamut.",
+    "lighting": "No directional light or cast shadows; flat color blocks articulate structure.",
+    "composition": "Equal-width modules, even gaps, three columns in landscape; adapt to three stacked rows in portrait with consistent spacing and focal hierarchy; statistical layouts follow data.",
+    "scale": "Peer objects occupy equal-sized visual boxes; do not map size to quantity without data; statistical geometry follows source data.",
+    "shape": "Broad simplified shapes, geometric silhouettes, rounded corners and sparse internal marks; use a new 3-unit detail-stroke rule instead of copying old inconsistent stroke widths.",
+    "edges": "Predominantly crisp hard edges; isolate each object from its ground, with no blur or lost atmospheric edges.",
+    "finish": "Comparable finish across peer objects; structural recognition first, with a single accent-color role rather than extra ornament.",
+    "texture": "Matte solid fills: no grain, paper texture or reflective gradients.",
+    "subject_rules": "One target per module; retain category-defining contours and structures, avoid unnecessary background props; prohibit prior subjects and text.",
+    "density": "Adequate whitespace inside each module and ordered gaps; reflow modules across aspect ratios without adding extraneous subjects.",
+    "anchor": "For three peer items, use one ochre accent item; if colors encode data, follow module 08 and its legend instead.",
+    "tension": "Ordered modules versus rounded or angular silhouettes; cool primary color versus a small warm accent.",
+    "typography": "Clear sans-serif title/label hierarchy; generated images supply illustrations only, with text and data composed in a separate SVG layer.",
+    "geometry_lock": "Lock values, units, categories, scales, zero baseline, legend and network edges; subject illustrations remain illustrative only.",
+    "negative": "Exclude old subjects, protected marks, irrelevant ornament, realistic lighting, glossy 3D, gradients, noise and pseudo-text; recognition must not rely on color."
+  },
+  "adaptation": {
+    "target_category": "{{target_category}}",
+    "color_projection": "Preserve color roles; project intrinsic colors into the limited gamut unless they encode data.",
+    "material_translation": "Use 2D fills and sparse internal marks for new materials.",
+    "density_reflow": "Three landscape columns or three portrait rows; retain spacing and bounded whitespace, no extra props.",
+    "focus_transfer": "Move recognition focus to the new target's defining structure, not the old image's details.",
+    "data_protection": "Never generate quantitative labels, ticks, values, legends, or relation edges."
+  },
+  "theme": {
+    "subject": "{{subject}}",
+    "state": "{{state}}",
+    "background": "{{background}}",
+    "focus": "{{focus}}",
+    "aspect_ratio": "{{aspect_ratio}}",
+    "required_text": "{{required_text}}"
+  }
+}
